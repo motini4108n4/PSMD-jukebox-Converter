@@ -1,5 +1,7 @@
 # PSMD-jukebox Converter
 
+V1.1: Shared native decoder; 227 ALAC tracks took about 77 s instead of 254 s (four jobs, same PC).
+
 A Windows application for converting BCSTM audio from Pokémon Super Mystery Dungeon into common audio formats with track names and metadata.
 
 ## System requirements
@@ -53,6 +55,6 @@ The original application code is licensed under GPL-3.0-or-later. Third-party so
 - [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
 - [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
 - Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE_GPL-3.0.txt`, `THIRD_PARTY.md`, and `licenses/`.
-- [Corresponding sources](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.0-source): application and third-party component sources and build materials.
+- [Corresponding sources](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.1-source): application and third-party component sources and build materials.
 
 Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.
