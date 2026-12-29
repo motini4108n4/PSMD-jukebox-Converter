@@ -1,5 +1,7 @@
 # PSMD-jukebox Converter
 
+V1.1：共通ネイティブDLLによる復号高速化。4並列の227曲ALAC変換は約254秒→77秒（同一PC）。
+
 『ポケモン超不思議のダンジョン』のBCSTM音声を、曲名やタグ情報を付けて一般的な音声形式へ変換するWindows向けアプリです。
 
 ## 動作環境
@@ -53,6 +55,6 @@ GUIは日本語・英語・韓国語・簡体字中国語・繁体字中国語�
 - [THIRD_PARTY.md](THIRD_PARTY.md)：第三者ライセンスとクレジット
 - [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md)：ビルド・再現手順
 - Windows x64配布ZIP内：`LICENSE_GPL-3.0.txt`、`THIRD_PARTY.md`、`licenses/`にライセンス・通知を収録しています。
-- [対応ソース一式](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.0-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
+- [対応ソース一式](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.1-source)：アプリおよび第三者コンポーネントのソース、ビルド資料。
 
 ゲームの名称・商標・楽曲・画像等の権利は各権利者に帰属します。本ツールは非公式のファン制作物です。
