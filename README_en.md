@@ -26,7 +26,7 @@ A Windows application for converting BCSTM audio from Pokémon Super Mystery Dun
 - Title, artist, album, composer, genre, and track number tags
 - Cover art embedding from a usable image
 
-The GUI supports five languages (Japanese, English, Korean, Simplified Chinese, and Traditional Chinese), while track names are available in Japanese and English. The standard list has 171 tracks; enabling the additional unused-track option adds 56 tracks not listed in the jukebox, for 227 total. Some additional entries may be used in the story, and some English names are matched titles or independent translations. Sound effects and music effects are excluded.
+The GUI supports five languages (Japanese, English, Korean, Simplified Chinese, and Traditional Chinese), while track names are available in Japanese and English. The standard list has 171 tracks; enabling the option to include tracks not listed in the jukebox adds 56 candidate tracks, for 227 total. Some additional entries may be used in the story, and some English names are matched titles or independent translations. Sound effects and music effects are excluded.
 
 ## Output location
 
@@ -34,7 +34,7 @@ The application creates an `output` folder in the selected output parent folder 
 
 ## Additional notes
 
-- Enable the additional unused-track option to include entries not listed in the jukebox.
+- In the public v1.1 release, enable the option labelled “Include unused tracks” to add tracks not listed in the jukebox. This does not mean that all added tracks are unused in the game.
 - Input BCSTM files are always retained. The application removes temporary conversion files.
 - When you select a usable cover image, it is embedded in the metadata. If the image is unavailable, the output has no cover. Cover images are not included.
 - The application contains no game data or converted music. Provide your own files that you are authorized to use.
