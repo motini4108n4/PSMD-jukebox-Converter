@@ -1,60 +1,40 @@
-# PSMD-jukebox Converter
+# PSMD-jukebox Converter V1.2
 
-V1.1: Shared native decoder; 227 ALAC tracks took about 77 s instead of 254 s (four jobs, same PC).
+A Windows tool to convert locally supplied, legally obtained, already-extracted BCSTM audio. No game, music or cover images are provided.
 
-A Windows application for converting BCSTM audio from Pokémon Super Mystery Dungeon into common audio formats with track names and metadata.
+## Scope
 
-## System requirements
+The standard list contains 171 jukebox tracks. Enable “Include tracks not in the jukebox” to see 56 extra entries, for a total of 227. Not all extra entries are confirmed unused; some may be used in the story. Sound effects and jingles are excluded. The Japanese and English track and tag languages are independent of the UI (Japanese, English, Korean, Simplified Chinese and Traditional Chinese). The extra-track English names consist of 26 sampled GTI waveform matches, one name I entered, 22 GTI DLC name correspondences and seven descriptive translations. Some official PSMD titles have not been confirmed. Double-click an extra track to see the warning when its title or use is uncertain.
 
-- Windows 10 or later, 64-bit
+## Using the tool
 
-## How to use
+Select the extracted BCSTM folder and a separate destination, rescan, and choose tracks. Select WAV, FLAC, MP3 or ALAC; set loops, common loop count or target minutes, fade, workers and metadata. Loops respect source loop information. Existing output files are protected. If desired, choose your own cover image that you have permission to use. No cover image is bundled. See the log after cancelling.
 
-1. Extract the RomFS from your own dumped copy of Pokémon Super Mystery Dungeon using Azahar or a Nintendo 3DS. Copy the `.bcstm` files from `(Title ID)\sound\stream` to a folder of your choice.
-   - Japanese title ID: `0004000000149B00`
-2. Keep `PSMD-jukebox_Converter.exe` and the `_internal` folder together, then launch the EXE.
-3. Select the folder containing the source `.bcstm` files.
-4. Set the output format, GUI language, track-name language, track selection, loop options, target playback duration, crossfade, parallel worker count, metadata, and cover art.
-5. Start conversion. You can stop a batch in progress from the application.
+My hand-created UI icon (motiti) is included. The track-name table includes titles I entered, reference-based correspondences and independent translations. Independent translations are not official names. Game names, song titles, trademarks and other materials remain the rights of their respective owners. Audio conversion uses the shared bundled FFmpeg 9.1/LAME 3.100 build; tags use Mutagen 1.48.1. See THIRD_PARTY.md and the source archives for build and license information.
 
-## Conversion and metadata
+The default genre is Soundtrack, regardless of UI language. The composer presets use the game's overall music composition/arrangement credits: Keisuke Ito,Yasuhiro Kawagoe,Noriko Murakami ([noisycroak](https://www.noisycroak.co.jp/works/product/pokemon_cho_dungeon.html)). These are not individual track credits. Choose the Japanese or English preset, enter your own value, or leave the composer field empty.
 
-- WAV, MP3, ALAC, and FLAC output
-- Five GUI languages and Japanese and English track names
-- Manual loop count or automatic loop count based on a target duration
-- Loop crossfade and parallel conversion
-- Title, artist, album, composer, genre, and track number tags
-- Cover art embedding from a usable image
+## Non-looping audio processing
 
-The GUI supports five languages (Japanese, English, Korean, Simplified Chinese, and Traditional Chinese), while track names are available in Japanese and English. The standard list has 171 tracks; enabling the option to include tracks not listed in the jukebox adds 56 candidate tracks, for 227 total. Some additional entries may be used in the story, and some English names are matched titles or independent translations. Sound effects and music effects are excluded.
+Tracks without valid BCSTM loop metadata are never faded out. Only contiguous leading or trailing PCM16 silence (absolute sample value at most 32 in every channel, approximately −60.2 dBFS) lasting at least one second is shortened, keeping 0.5 seconds at each affected edge on sample-frame boundaries. Internal silence, shorter tails, and entirely silent tracks are preserved.
 
-## Output location
+Tracks with valid loop metadata are not trimmed, even when additional loop repeats are set to zero. Processing is performed on decoded PCM before the existing FFmpeg encoding and Mutagen tagging workflow for WAV, FLAC, MP3 and ALAC.
 
-The application creates an `output` folder in the selected output parent folder and saves converted files there. By default, the parent is the folder containing the EXE. You can select another parent folder using the GUI button. Logs are saved in the `logs` folder beside the EXE.
+## Changes in V1.2
 
-## Additional notes
+- Unified window layout: input/output, metadata, track selection, conversion settings and log.
+- The option for 56 additional tracks is labelled “Include tracks not in the jukebox”. Track scope is unchanged.
+- Work-wide composer presets and Soundtrack genre defaults are retained.
 
-- In the public v1.1 release, enable the option labelled “Include unused tracks” to add tracks not listed in the jukebox. This does not mean that all added tracks are unused in the game.
-- Input BCSTM files are always retained. The application removes temporary conversion files.
-- When you select a usable cover image, it is embedded in the metadata. If the image is unavailable, the output has no cover. Cover images are not included.
-- The application contains no game data or converted music. Provide your own files that you are authorized to use.
-- If the application does not start, install the [Microsoft Visual C++ x64 Redistributable](https://learn.microsoft.com/en-us/cpp/windows/latest-supported-vc-redist).
+## Changes in V1.1
 
-## Credits
+- Faster DSP-ADPCM decoding using a shared native C DLL; the default remains four parallel jobs.
+- Track lists, selection, loop/fade/non-loop silence handling and output settings are unchanged. The composer field is an additional metadata setting.
+- On the same test PC with four workers, the 227-track ALAC conversion fell from about 254 seconds to 77 seconds (about 3.3x), with identical SHA-256 file hashes for all 227 outputs before the composer-tag option was added. Actual speed depends on system and settings.
+- Corresponding native DLL source, build instructions and licenses are in `native/` and `NATIVE_CORE_BUILD.md` in the tagged repository source. The distribution includes `licenses/NATIVE_CORE_LICENSE.txt` and `licenses/vgmstream-COPYING.txt`.
+- A missing or invalid native DLL produces a warning in the log and automatically falls back to the original Python decoder.
 
-Code: Codex
 
-Track naming, configuration, fixes, and other adjustments: もちち (motiti)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2 release](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2)
 
-## Licenses
 
-The original application code is licensed under GPL-3.0-or-later. Third-party software and materials are subject to their respective licenses.
-
-- [LICENSE](LICENSE): application license text
-- [LICENSE_SCOPE.md](LICENSE_SCOPE.md): license scope
-- [THIRD_PARTY.md](THIRD_PARTY.md): third-party license notices and credits
-- [BUILD_AND_REPRODUCE.md](BUILD_AND_REPRODUCE.md): build and reproduction instructions
-- Inside the Windows x64 distribution ZIP: license texts and notices are included in `LICENSE_GPL-3.0.txt`, `THIRD_PARTY.md`, and `licenses/`.
-- [Corresponding sources](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.1-source): application and third-party component sources and build materials.
-
-Rights to game names, trademarks, music and images remain with their respective owners. This is an unofficial fan-made tool.

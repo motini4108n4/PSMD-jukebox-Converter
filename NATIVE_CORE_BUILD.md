@@ -1,0 +1,11 @@
+# Shared DSP native core (ABI 1)
+
+The shipped `tools/pmd_audio_core.dll` has SHA-256 `9281B3562B6EDF2448FE8296DA28DEF9B47A5ACCE3492D29DF0686912C6CD900`. The matching binary is available in the Windows runtime archive. The repository contains the exact C source, header, GPL-3.0 license and retained vgmstream r2168 copyright notice; see BUILD_FROM_REPOSITORY.md before building. This is only the DSP arithmetic kernel, not a game file parser or game asset.
+
+Build environment: Windows x64, MSYS2 UCRT64 GCC 16.2.0 Rev4. From `native/`, execute `build_native.ps1` (or manually invoke `C:\msys64\ucrt64\bin\gcc.exe -std=c11 -O3 -fno-fast-math -Wall -Wextra -Werror -shared pmd_audio_core.c -o pmd_audio_core.dll`). For a source rebuild, copy the rebuilt DLL to `tools/pmd_audio_core.dll`. The released DLL is pinned by SHA in `src/native_bcstm.py` and `build_release.py`. PE build timestamps and toolchain differences may cause a different binary hash; if intentionally rebuilding, independently validate the rebuilt DLL's ABI and synthetic/real PCM against the reference, update both hash constants to the rebuilt artifact, and record its hash. Do not bypass runtime checks. To recreate the shipped package with the already-built matching DLL, copy the matching runtime DLL into native/ after verifying its SHA-256, as described in BUILD_FROM_REPOSITORY.md, and follow `build_release.py` instructions.
+
+Imports in the shipped DLL are KERNEL32.dll and Windows UCRT api-ms-win-crt-private/runtime/stdio-l1-1-0 DLLs; no additional compiler runtime binary is shipped. GCC/MinGW-w64 runtime notices remain in `licenses/audio/`. The existing Python and audio corresponding-source archives retain their original hashes; native C source is newly included here.
+
+The Python BCSTM parser, PCM8/PCM16 path, loops, fades, edge trimming, FFmpeg and Mutagen code remain as before. The wrapper validates ABI and binary SHA256, restricts loading to the bundled absolute path, checks cancellation between bounded DSP chunks, and preserves the prior list return contract.
+
+Missing or rejected DLLs fall back to the original Python decoder, with a worker log warning. No unverified DLL is loaded. The fallback preserves existing output behavior, rather than substituting a different implementation. A native kernel error during actual decoding remains an error, not silently reinterpreted.

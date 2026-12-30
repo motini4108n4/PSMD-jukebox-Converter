@@ -1,0 +1,4294 @@
+[
+  {
+    "internal_id": 208,
+    "internal_name": "BGM_DLC_001",
+    "internal_filename": "BGM_DLC_001.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_001",
+    "title_en": "BGM_DLC_001",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_001",
+      "candidate_title": "ハガネ山",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ハガネ山",
+      "en": "Mt. Steel"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "RT",
+          "id": "BGM_DUN_HAGANE_01",
+          "en": "Mt. Steel",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 170,
+    "internal_name": "BGM_DLC_002",
+    "internal_filename": "BGM_DLC_002.dspadpcm.bcstm",
+    "title_ja": "レックウザとの戦い",
+    "title_en": "Battle with Rayquaza",
+    "jukebox_number": 170,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #170; English list order #170",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 200,
+    "internal_name": "BGM_DLC_003",
+    "internal_filename": "BGM_DLC_003.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_003",
+    "title_en": "BGM_DLC_003",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_003",
+      "candidate_title": "新たなる冒険",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "新たなる冒険",
+      "en": "A New Adventure"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 216,
+    "internal_name": "BGM_DLC_004",
+    "internal_filename": "BGM_DLC_004.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_004",
+    "title_en": "BGM_DLC_004",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_004",
+      "candidate_title": "別れの時……",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "別れの時……",
+      "en": "Time to Say Good-Bye..."
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 191,
+    "internal_name": "BGM_DLC_005",
+    "internal_filename": "BGM_DLC_005.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_005",
+    "title_en": "BGM_DLC_005",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_005",
+      "candidate_title": "マクノシタ訓練所",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "マクノシタ訓練所",
+      "en": "Makuhita Dojo"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 220,
+    "internal_name": "BGM_DLC_006",
+    "internal_filename": "BGM_DLC_006.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_006",
+    "title_en": "BGM_DLC_006",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_006",
+      "candidate_title": "逃亡の旅",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "逃亡の旅",
+      "en": "The Escape"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "RT",
+          "id": "BGM_EVE_ESCAPE_01",
+          "en": "The Escape",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 210,
+    "internal_name": "BGM_DLC_007",
+    "internal_filename": "BGM_DLC_007.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_007",
+    "title_en": "BGM_DLC_007",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_007",
+      "candidate_title": "電磁波の洞窟",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "電磁波の洞窟",
+      "en": "Thunderwave Cave"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "RT",
+          "id": "BGM_DUN_DENJIHA_01",
+          "en": "Thunderwave Cave",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 228,
+    "internal_name": "BGM_DLC_008",
+    "internal_filename": "BGM_DLC_008.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_008",
+    "title_en": "BGM_DLC_008",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_008",
+      "candidate_title": "エンディング 救助隊",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "エンディング 救助隊",
+      "en": "The End: Rescue Team"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 203,
+    "internal_name": "BGM_DLC_009",
+    "internal_filename": "BGM_DLC_009.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_009",
+    "title_en": "BGM_DLC_009",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_009",
+      "candidate_title": "おおいなるきょうこく",
+      "evidence": "音高特徴の全長寄り比較。編曲・同一曲は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "おおいなるきょうこく",
+      "en": "Great Canyon"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 213,
+    "internal_name": "BGM_DLC_010",
+    "internal_filename": "BGM_DLC_010.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_010",
+    "title_en": "BGM_DLC_010",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_010",
+      "candidate_title": "夢の中のサーナイト",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "夢の中のサーナイト",
+      "en": "Gardevoir in a Dream"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "RT",
+          "id": "BGM_EVE_DREAM_01",
+          "en": "Gardevoir In a Dream",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 222,
+    "internal_name": "BGM_DLC_011",
+    "internal_filename": "BGM_DLC_011.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_011",
+    "title_en": "BGM_DLC_011",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_011",
+      "candidate_title": "炎の山",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "炎の山",
+      "en": "Mt. Blaze"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "RT",
+          "id": "BGM_DUN_HONOO_01",
+          "en": "Mt. Blaze",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 199,
+    "internal_name": "BGM_DLC_012",
+    "internal_filename": "BGM_DLC_012.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_012",
+    "title_en": "BGM_DLC_012",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_012",
+      "candidate_title": "巨星接近！",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "巨星接近！",
+      "en": "The Giant Star Approaches!"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 214,
+    "internal_name": "BGM_DLC_013",
+    "internal_filename": "BGM_DLC_013.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_013",
+    "title_en": "BGM_DLC_013",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_013",
+      "candidate_title": "修行の山",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "修行の山",
+      "en": "Mt. Travail"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:58",
+          "en": "Mt. Travail",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:58",
+          "en": "Mt. Travail",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:58",
+          "en": "Mt. Travail",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 197,
+    "internal_name": "BGM_DLC_014",
+    "internal_filename": "BGM_DLC_014.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_014",
+    "title_en": "BGM_DLC_014",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_014",
+      "candidate_title": "プクリンギルド",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "プクリンギルド",
+      "en": "Wigglytuff's Guild"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 215,
+    "internal_name": "BGM_DLC_015",
+    "internal_filename": "BGM_DLC_015.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_015",
+    "title_en": "BGM_DLC_015",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_015",
+      "candidate_title": "沿岸の岩場",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "沿岸の岩場",
+      "en": "Craggy Coast"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:26",
+          "en": "Craggy Coast",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:26",
+          "en": "Craggy Coast",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:26",
+          "en": "Craggy Coast",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 198,
+    "internal_name": "BGM_DLC_016",
+    "internal_filename": "BGM_DLC_016.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_016",
+    "title_en": "BGM_DLC_016",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_016",
+      "candidate_title": "トレジャータウン",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "トレジャータウン",
+      "en": "Treasure Town"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:9",
+          "en": "Treasure Town",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:9",
+          "en": "Treasure Town",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:9",
+          "en": "Treasure Town",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 212,
+    "internal_name": "BGM_DLC_017",
+    "internal_filename": "BGM_DLC_017.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_017",
+    "title_en": "BGM_DLC_017",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_017",
+      "candidate_title": "ランダムダンジョン２",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ランダムダンジョン２",
+      "en": "Random Dungeon Theme 2"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:45",
+          "en": "Random Dungeon Theme 2",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:45",
+          "en": "Random Dungeon Theme 2",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:45",
+          "en": "Random Dungeon Theme 2",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 218,
+    "internal_name": "BGM_DLC_018",
+    "internal_filename": "BGM_DLC_018.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_018",
+    "title_en": "BGM_DLC_018",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_018",
+      "candidate_title": "時の歯車",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "時の歯車",
+      "en": "The Time Gear"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:77",
+          "en": "Time Gear",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:77",
+          "en": "Time Gear",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:77",
+          "en": "Time Gear",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 209,
+    "internal_name": "BGM_DLC_019",
+    "internal_filename": "BGM_DLC_019.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_019",
+    "title_en": "BGM_DLC_019",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_019",
+      "candidate_title": "リンゴの森",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "リンゴの森",
+      "en": "Apple Woods"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:25",
+          "en": "Apple Woods",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:25",
+          "en": "Apple Woods",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:25",
+          "en": "Apple Woods",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 211,
+    "internal_name": "BGM_DLC_020",
+    "internal_filename": "BGM_DLC_020.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_020",
+    "title_en": "BGM_DLC_020",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_020",
+      "candidate_title": "夕暮れの海岸で",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "夕暮れの海岸で",
+      "en": "On the Beach at Dusk"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:69",
+          "en": "On the Beach at Dusk",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:69",
+          "en": "On the Beach at Dusk",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:69",
+          "en": "On the Beach at Dusk",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 219,
+    "internal_name": "BGM_DLC_021",
+    "internal_filename": "BGM_DLC_021.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_021",
+    "title_en": "BGM_DLC_021",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_021",
+      "candidate_title": "幻の大地",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "幻の大地",
+      "en": "Hidden Land"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [
+        {
+          "game": "EOS",
+          "id": "sky:48",
+          "en": "Hidden Land",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:48",
+          "en": "Hidden Land",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:48",
+          "en": "Hidden Land",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 192,
+    "internal_name": "BGM_DLC_022",
+    "internal_filename": "BGM_DLC_022.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_022",
+    "title_en": "BGM_DLC_022",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_022",
+      "candidate_title": "時の海を越えて",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "時の海を越えて",
+      "en": "Through the Sea of Time"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 227,
+    "internal_name": "BGM_DLC_023",
+    "internal_filename": "BGM_DLC_023.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DLC_023",
+    "title_en": "BGM_DLC_023",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DLC_023",
+      "candidate_title": "時限の塔",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "時限の塔",
+      "en": "Temporal Tower"
+    },
+    "title_provenance": {
+      "english": "gti_dlc_title_correspondence",
+      "reference_matches": [],
+      "note": "GTI DLC title mapped by matching Japanese title and DLC track listing; PSMD official title and waveform identity not asserted.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "https://wikiwiki.jp/pokedun-cho/%E3%82%B8%E3%83%A5%E3%83%BC%E3%82%AF%E3%83%9C%E3%83%83%E3%82%AF%E3%82%B9",
+        "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9mon_Mystery_Dungeon:_Magnagate_and_the_Infinite_Labyrinth#Downloadable_content",
+        "https://mysterydungeonwiki.com/wiki/Gates:DLC_Editing_Tutorial#DLC_Filenames"
+      ]
+    }
+  },
+  {
+    "internal_id": 171,
+    "internal_name": "BGM_DLC_024",
+    "internal_filename": "BGM_DLC_024.dspadpcm.bcstm",
+    "title_ja": "決戦！ ディアルガ！",
+    "title_en": "Dialga's Fight to the Finish!",
+    "jukebox_number": 171,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #171; English list order #171",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 138,
+    "internal_name": "BGM_DUN_01_2_OLD",
+    "internal_filename": "BGM_DUN_01_2_OLD.dspadpcm.bcstm",
+    "title_ja": "まぼろしのでこぼこ山",
+    "title_en": "Illusory Ragged Mountain",
+    "jukebox_number": 138,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #138; English list order #138",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 137,
+    "internal_name": "BGM_DUN_01_OLD",
+    "internal_filename": "BGM_DUN_01_OLD.dspadpcm.bcstm",
+    "title_ja": "でこぼこ山",
+    "title_en": "Ragged Mountain",
+    "jukebox_number": 137,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #137; English list order #137",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 6,
+    "internal_name": "BGM_DUN_01",
+    "internal_filename": "BGM_DUN_01.dspadpcm.bcstm",
+    "title_ja": "ジョバンとうげ",
+    "title_en": "Open Pass",
+    "jukebox_number": 6,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #006; English list order #006",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 139,
+    "internal_name": "BGM_DUN_02_OLD",
+    "internal_filename": "BGM_DUN_02_OLD.dspadpcm.bcstm",
+    "title_ja": "石の洞窟",
+    "title_en": "Stony Cave",
+    "jukebox_number": 139,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #139; English list order #139",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 7,
+    "internal_name": "BGM_DUN_02",
+    "internal_filename": "BGM_DUN_02.dspadpcm.bcstm",
+    "title_ja": "シンリョクの森",
+    "title_en": "Lush Forest",
+    "jukebox_number": 7,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #007; English list order #007",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 140,
+    "internal_name": "BGM_DUN_03_OLD",
+    "internal_filename": "BGM_DUN_03_OLD.dspadpcm.bcstm",
+    "title_ja": "カゲロウ峠",
+    "title_en": "Hazy Pass",
+    "jukebox_number": 140,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #140; English list order #140",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 17,
+    "internal_name": "BGM_DUN_03",
+    "internal_filename": "BGM_DUN_03.dspadpcm.bcstm",
+    "title_ja": "こわそうな森",
+    "title_en": "Foreboding Forest",
+    "jukebox_number": 17,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #017; English list order #017",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 145,
+    "internal_name": "BGM_DUN_04_OLD",
+    "internal_filename": "BGM_DUN_04_OLD.dspadpcm.bcstm",
+    "title_ja": "シキサイの森",
+    "title_en": "Inflora Forest",
+    "jukebox_number": 145,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #145; English list order #145",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 23,
+    "internal_name": "BGM_DUN_04",
+    "internal_filename": "BGM_DUN_04.dspadpcm.bcstm",
+    "title_ja": "モグリュー炭鉱",
+    "title_en": "Drilbur Coal Mine",
+    "jukebox_number": 23,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #023; English list order #023",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 144,
+    "internal_name": "BGM_DUN_05_OLD",
+    "internal_filename": "BGM_DUN_05_OLD.dspadpcm.bcstm",
+    "title_ja": "荒れ果て谷",
+    "title_en": "Desolate Canyon",
+    "jukebox_number": 144,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #144; English list order #144",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 28,
+    "internal_name": "BGM_DUN_05",
+    "internal_filename": "BGM_DUN_05.dspadpcm.bcstm",
+    "title_ja": "学校うらの森",
+    "title_en": "School Forest",
+    "jukebox_number": 28,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #028; English list order #028",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 151,
+    "internal_name": "BGM_DUN_06_OLD",
+    "internal_filename": "BGM_DUN_06_OLD.dspadpcm.bcstm",
+    "title_ja": "グレッシャーパレス",
+    "title_en": "Glacier Palace",
+    "jukebox_number": 151,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #151; English list order #151",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 32,
+    "internal_name": "BGM_DUN_06",
+    "internal_filename": "BGM_DUN_06.dspadpcm.bcstm",
+    "title_ja": "キララ山",
+    "title_en": "Glittering Mountain",
+    "jukebox_number": 32,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #032; English list order #032",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 37,
+    "internal_name": "BGM_DUN_07",
+    "internal_filename": "BGM_DUN_07.dspadpcm.bcstm",
+    "title_ja": "カンロ草原",
+    "title_en": "Nectar Meadow",
+    "jukebox_number": 37,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #037; English list order #037",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 154,
+    "internal_name": "BGM_DUN_08_OLD",
+    "internal_filename": "BGM_DUN_08_OLD.dspadpcm.bcstm",
+    "title_ja": "闇夜の森",
+    "title_en": "Forest of Shadows",
+    "jukebox_number": 154,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #154; English list order #154",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 39,
+    "internal_name": "BGM_DUN_08",
+    "internal_filename": "BGM_DUN_08.dspadpcm.bcstm",
+    "title_ja": "ニョロボンリバー",
+    "title_en": "Poliwrath River",
+    "jukebox_number": 39,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #039; English list order #039",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 157,
+    "internal_name": "BGM_DUN_09_OLD",
+    "internal_filename": "BGM_DUN_09_OLD.dspadpcm.bcstm",
+    "title_ja": "イエローキャニオン",
+    "title_en": "Ochre Quarry",
+    "jukebox_number": 157,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #157; English list order #157",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 47,
+    "internal_name": "BGM_DUN_09",
+    "internal_filename": "BGM_DUN_09.dspadpcm.bcstm",
+    "title_ja": "いにしえの骨跡",
+    "title_en": "Ancient Barrow",
+    "jukebox_number": 47,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #047; English list order #047",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 160,
+    "internal_name": "BGM_DUN_10_2_OLD",
+    "internal_filename": "BGM_DUN_10_2_OLD.dspadpcm.bcstm",
+    "title_ja": "まぼろしの風穴の丘",
+    "title_en": "Illusory Holehills",
+    "jukebox_number": 160,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #160; English list order #160",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 159,
+    "internal_name": "BGM_DUN_10_OLD",
+    "internal_filename": "BGM_DUN_10_OLD.dspadpcm.bcstm",
+    "title_ja": "風穴の丘",
+    "title_en": "Holehills",
+    "jukebox_number": 159,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #159; English list order #159",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 49,
+    "internal_name": "BGM_DUN_10",
+    "internal_filename": "BGM_DUN_10.dspadpcm.bcstm",
+    "title_ja": "テンケイ山",
+    "title_en": "Revelation Mountain",
+    "jukebox_number": 49,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #049; English list order #049",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 155,
+    "internal_name": "BGM_DUN_11_OLD",
+    "internal_filename": "BGM_DUN_11_OLD.dspadpcm.bcstm",
+    "title_ja": "あかつきの山岳",
+    "title_en": "Daybreak Ridge",
+    "jukebox_number": 155,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #155; English list order #155",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 52,
+    "internal_name": "BGM_DUN_11",
+    "internal_filename": "BGM_DUN_11.dspadpcm.bcstm",
+    "title_ja": "キリタッタ山脈",
+    "title_en": "Sheer Mountain Range",
+    "jukebox_number": 52,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #052; English list order #052",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 132,
+    "internal_name": "BGM_DUN_12_OLD",
+    "internal_filename": "BGM_DUN_12_OLD.dspadpcm.bcstm",
+    "title_ja": "無限大ダンジョン１",
+    "title_en": "Unlimited Dungeon 1",
+    "jukebox_number": 132,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #132; English list order #132",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 53,
+    "internal_name": "BGM_DUN_12",
+    "internal_filename": "BGM_DUN_12.dspadpcm.bcstm",
+    "title_ja": "なだらかな洞窟",
+    "title_en": "Gentle Slope Cave",
+    "jukebox_number": 53,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #053; English list order #053",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 149,
+    "internal_name": "BGM_DUN_13_OLD",
+    "internal_filename": "BGM_DUN_13_OLD.dspadpcm.bcstm",
+    "title_ja": "大氷河",
+    "title_en": "Great Glacier",
+    "jukebox_number": 149,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #149; English list order #149",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 59,
+    "internal_name": "BGM_DUN_13",
+    "internal_filename": "BGM_DUN_13.dspadpcm.bcstm",
+    "title_ja": "神秘の森",
+    "title_en": "Echoes of the Mystical Forest",
+    "jukebox_number": 59,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #059; English list order #059",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 143,
+    "internal_name": "BGM_DUN_14_OLD",
+    "internal_filename": "BGM_DUN_14_OLD.dspadpcm.bcstm",
+    "title_ja": "トントン山",
+    "title_en": "Stompstump Peak",
+    "jukebox_number": 143,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #143; English list order #143",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 63,
+    "internal_name": "BGM_DUN_14",
+    "internal_filename": "BGM_DUN_14.dspadpcm.bcstm",
+    "title_ja": "炎の島の火山",
+    "title_en": "Fire Island Volcano",
+    "jukebox_number": 63,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #063; English list order #063",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 146,
+    "internal_name": "BGM_DUN_15_OLD",
+    "internal_filename": "BGM_DUN_15_OLD.dspadpcm.bcstm",
+    "title_ja": "ドウコクの谷",
+    "title_en": "Crags of Lament",
+    "jukebox_number": 146,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #146; English list order #146",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 70,
+    "internal_name": "BGM_DUN_15",
+    "internal_filename": "BGM_DUN_15.dspadpcm.bcstm",
+    "title_ja": "決戦ヶ岳",
+    "title_en": "Showdown Mountain",
+    "jukebox_number": 70,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #070; English list order #070",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 150,
+    "internal_name": "BGM_DUN_16_OLD",
+    "internal_filename": "BGM_DUN_16_OLD.dspadpcm.bcstm",
+    "title_ja": "氷の地下道",
+    "title_en": "Glacial Underpass",
+    "jukebox_number": 150,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #150; English list order #150",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 223,
+    "internal_name": "BGM_DUN_16",
+    "internal_filename": "BGM_DUN_16.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_DUN_16",
+    "title_en": "BGM_DUN_16",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_DUN_16",
+      "candidate_title": "テンケイ山（2回目）",
+      "evidence": "音高特徴の全長寄り比較。編曲・同一曲は未確定 / 収録あり、使用未確認 / 非公式Wikiは章16のテンケイ山と報告",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "テンケイ山（2回目）",
+      "en": "Revelation Mountain (Second Visit)"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 148,
+    "internal_name": "BGM_DUN_17_OLD",
+    "internal_filename": "BGM_DUN_17_OLD.dspadpcm.bcstm",
+    "title_ja": "地脈のはざま",
+    "title_en": "Telluric Path",
+    "jukebox_number": 148,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #148; English list order #148",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 78,
+    "internal_name": "BGM_DUN_17",
+    "internal_filename": "BGM_DUN_17.dspadpcm.bcstm",
+    "title_ja": "ならくの荒野",
+    "title_en": "Abyssal Badlands",
+    "jukebox_number": 78,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #078; English list order #078",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 153,
+    "internal_name": "BGM_DUN_18_OLD",
+    "internal_filename": "BGM_DUN_18_OLD.dspadpcm.bcstm",
+    "title_ja": "ゲノウエア間道",
+    "title_en": "Kilionea Road",
+    "jukebox_number": 153,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #153; English list order #153",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 80,
+    "internal_name": "BGM_DUN_18",
+    "internal_filename": "BGM_DUN_18.dspadpcm.bcstm",
+    "title_ja": "シンエン洞窟",
+    "title_en": "Cave of the Deep",
+    "jukebox_number": 80,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #080; English list order #080",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 158,
+    "internal_name": "BGM_DUN_19_OLD",
+    "internal_filename": "BGM_DUN_19_OLD.dspadpcm.bcstm",
+    "title_ja": "カレカレ草原",
+    "title_en": "Withered Savanna",
+    "jukebox_number": 158,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #158; English list order #158",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 81,
+    "internal_name": "BGM_DUN_19",
+    "internal_filename": "BGM_DUN_19.dspadpcm.bcstm",
+    "title_ja": "静かな岩場",
+    "title_en": "Calm Craggy Area",
+    "jukebox_number": 81,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #081; English list order #081",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 161,
+    "internal_name": "BGM_DUN_20_OLD",
+    "internal_filename": "BGM_DUN_20_OLD.dspadpcm.bcstm",
+    "title_ja": "カエン砂漠",
+    "title_en": "Scorching Desert",
+    "jukebox_number": 161,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #161; English list order #161",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 84,
+    "internal_name": "BGM_DUN_20",
+    "internal_filename": "BGM_DUN_20.dspadpcm.bcstm",
+    "title_ja": "地天の山",
+    "title_en": "Reverse Mountain",
+    "jukebox_number": 84,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #084; English list order #084",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 162,
+    "internal_name": "BGM_DUN_21_OLD",
+    "internal_filename": "BGM_DUN_21_OLD.dspadpcm.bcstm",
+    "title_ja": "シアンの迷い道",
+    "title_en": "Tyrian Maze",
+    "jukebox_number": 162,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #162; English list order #162",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 88,
+    "internal_name": "BGM_DUN_21",
+    "internal_filename": "BGM_DUN_21.dspadpcm.bcstm",
+    "title_ja": "海中洞窟",
+    "title_en": "Depths of the Submerged Cave",
+    "jukebox_number": 88,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #088; English list order #088",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 164,
+    "internal_name": "BGM_DUN_22_OLD",
+    "internal_filename": "BGM_DUN_22_OLD.dspadpcm.bcstm",
+    "title_ja": "グレッシャーパレス 東の塔",
+    "title_en": "Glacier Palace: Eastern Spire",
+    "jukebox_number": 164,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #164; English list order #164",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 89,
+    "internal_name": "BGM_DUN_22",
+    "internal_filename": "BGM_DUN_22.dspadpcm.bcstm",
+    "title_ja": "古代遺跡",
+    "title_en": "Prehistoric Ruins",
+    "jukebox_number": 89,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #089; English list order #089",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 165,
+    "internal_name": "BGM_DUN_23_OLD",
+    "internal_filename": "BGM_DUN_23_OLD.dspadpcm.bcstm",
+    "title_ja": "グレッシャーパレス 西の塔",
+    "title_en": "Glacier Palace: Western Spire",
+    "jukebox_number": 165,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #165; English list order #165",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 92,
+    "internal_name": "BGM_DUN_23",
+    "internal_filename": "BGM_DUN_23.dspadpcm.bcstm",
+    "title_ja": "はじまりの森への道",
+    "title_en": "Road to Primeval Forest",
+    "jukebox_number": 92,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #092; English list order #092",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 166,
+    "internal_name": "BGM_DUN_24_OLD",
+    "internal_filename": "BGM_DUN_24_OLD.dspadpcm.bcstm",
+    "title_ja": "グレッシャーパレス 大結晶の塔",
+    "title_en": "Glacier Palace: Great Spire",
+    "jukebox_number": 166,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #166; English list order #166",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 98,
+    "internal_name": "BGM_DUN_24",
+    "internal_filename": "BGM_DUN_24.dspadpcm.bcstm",
+    "title_ja": "生命の木 はこびの千本根",
+    "title_en": "Tree of Life: Roots",
+    "jukebox_number": 98,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #098; English list order #098",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 142,
+    "internal_name": "BGM_DUN_25_2_OLD",
+    "internal_filename": "BGM_DUN_25_2_OLD.dspadpcm.bcstm",
+    "title_ja": "まぼろしのカゲロウ峠",
+    "title_en": "Illusory Hazy Pass",
+    "jukebox_number": 142,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #142; English list order #142",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 141,
+    "internal_name": "BGM_DUN_25_OLD",
+    "internal_filename": "BGM_DUN_25_OLD.dspadpcm.bcstm",
+    "title_ja": "カゲロウ峠 高地",
+    "title_en": "Hazy Pass: Highlands",
+    "jukebox_number": 141,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #141; English list order #141",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 99,
+    "internal_name": "BGM_DUN_25",
+    "internal_filename": "BGM_DUN_25.dspadpcm.bcstm",
+    "title_ja": "生命の木 かがやきの幹",
+    "title_en": "Tree of Life: Trunk",
+    "jukebox_number": 99,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #099; English list order #099",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 147,
+    "internal_name": "BGM_DUN_26_OLD",
+    "internal_filename": "BGM_DUN_26_OLD.dspadpcm.bcstm",
+    "title_ja": "ドウコクの谷 奥地",
+    "title_en": "Within the Crags of Lament",
+    "jukebox_number": 147,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #147; English list order #147",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 130,
+    "internal_name": "BGM_DUN_26",
+    "internal_filename": "BGM_DUN_26.dspadpcm.bcstm",
+    "title_ja": "ミステリージャングル",
+    "title_en": "Mystery Jungle",
+    "jukebox_number": 130,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #130; English list order #130",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 152,
+    "internal_name": "BGM_DUN_27_OLD",
+    "internal_filename": "BGM_DUN_27_OLD.dspadpcm.bcstm",
+    "title_ja": "グレッシャーパレス 最上部",
+    "title_en": "Glacier Palace: Reaches",
+    "jukebox_number": 152,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #152; English list order #152",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 129,
+    "internal_name": "BGM_DUN_27",
+    "internal_filename": "BGM_DUN_27.dspadpcm.bcstm",
+    "title_ja": "せいれいの砂丘",
+    "title_en": "Sand Dune of Spirits",
+    "jukebox_number": 129,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #129; English list order #129",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 156,
+    "internal_name": "BGM_DUN_28_OLD",
+    "internal_filename": "BGM_DUN_28_OLD.dspadpcm.bcstm",
+    "title_ja": "あかつきの山岳 高地",
+    "title_en": "Daybreak Ridge: Highlands",
+    "jukebox_number": 156,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #156; English list order #156",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 131,
+    "internal_name": "BGM_DUN_28",
+    "internal_filename": "BGM_DUN_28.dspadpcm.bcstm",
+    "title_ja": "じょうかの洞窟",
+    "title_en": "Purifying Cave",
+    "jukebox_number": 131,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #131; English list order #131",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 163,
+    "internal_name": "BGM_DUN_29_OLD",
+    "internal_filename": "BGM_DUN_29_OLD.dspadpcm.bcstm",
+    "title_ja": "シアンの迷い道 最奥部",
+    "title_en": "Tyrian Maze: Inner Chamber",
+    "jukebox_number": 163,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #163; English list order #163",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 121,
+    "internal_name": "BGM_DUN_29",
+    "internal_filename": "BGM_DUN_29.dspadpcm.bcstm",
+    "title_ja": "海岸の洞窟",
+    "title_en": "Beach Cave",
+    "jukebox_number": 121,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #121; English list order #121",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 133,
+    "internal_name": "BGM_DUN_30_OLD",
+    "internal_filename": "BGM_DUN_30_OLD.dspadpcm.bcstm",
+    "title_ja": "無限大ダンジョン２",
+    "title_en": "Unlimited Dungeon 2",
+    "jukebox_number": 133,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #133; English list order #133",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 120,
+    "internal_name": "BGM_DUN_30",
+    "internal_filename": "BGM_DUN_30.dspadpcm.bcstm",
+    "title_ja": "森と山のささやき",
+    "title_en": "Whispers of the Forests and Mountains",
+    "jukebox_number": 120,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #120; English list order #120",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 134,
+    "internal_name": "BGM_DUN_31_OLD",
+    "internal_filename": "BGM_DUN_31_OLD.dspadpcm.bcstm",
+    "title_ja": "無限大ダンジョン３",
+    "title_en": "Unlimited Dungeon 3",
+    "jukebox_number": 134,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #134; English list order #134",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 122,
+    "internal_name": "BGM_DUN_31",
+    "internal_filename": "BGM_DUN_31.dspadpcm.bcstm",
+    "title_ja": "エレキ平原",
+    "title_en": "Amp Plains",
+    "jukebox_number": 122,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #122; English list order #122",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 123,
+    "internal_name": "BGM_DUN_32",
+    "internal_filename": "BGM_DUN_32.dspadpcm.bcstm",
+    "title_ja": "水晶の洞窟",
+    "title_en": "Crystal Cave",
+    "jukebox_number": 123,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #123; English list order #123",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 126,
+    "internal_name": "BGM_DUN_MONSTERHOUSE",
+    "internal_filename": "BGM_DUN_MONSTERHOUSE.dspadpcm.bcstm",
+    "title_ja": "モンスターハウスだ！",
+    "title_en": "It's a Monster House!",
+    "jukebox_number": 126,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #126; English list order #126",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 127,
+    "internal_name": "BGM_DUN_SHOP",
+    "internal_filename": "BGM_DUN_SHOP.dspadpcm.bcstm",
+    "title_ja": "カクレオンのお店",
+    "title_en": "Kecleon Shop",
+    "jukebox_number": 127,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #127; English list order #127",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 128,
+    "internal_name": "BGM_DUN_STEAL",
+    "internal_filename": "BGM_DUN_STEAL.dspadpcm.bcstm",
+    "title_ja": "わるものだぁ！",
+    "title_en": "Stop, Thief!",
+    "jukebox_number": 128,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #128; English list order #128",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 105,
+    "internal_name": "BGM_EVE_AKIRAMERUNA",
+    "internal_filename": "BGM_EVE_AKIRAMERUNA.dspadpcm.bcstm",
+    "title_ja": "あきらめるな",
+    "title_en": "Don't Give Up",
+    "jukebox_number": 105,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #105; English list order #105",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 201,
+    "internal_name": "BGM_EVE_BENRI_01",
+    "internal_filename": "BGM_EVE_BENRI_01.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_BENRI_01",
+    "title_en": "BGM_EVE_BENRI_01",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_BENRI_01",
+      "candidate_title": "ポケモンの仲間達 アレンジ",
+      "evidence": "複数3秒区間の波形相関。全曲同一・名称は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ポケモンの仲間達 アレンジ",
+      "en": "Pokémon Friends: Arrangement"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_BENRI_01",
+          "en": "Pokémon Friends: Arrangement",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_BENRI_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 96,
+    "internal_name": "BGM_EVE_BOKUTACHIHA_TOBERU",
+    "internal_filename": "BGM_EVE_BOKUTACHIHA_TOBERU.dspadpcm.bcstm",
+    "title_ja": "ぼくたちは飛べる！",
+    "title_en": "We Can Fly!",
+    "jukebox_number": 96,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #096; English list order #096",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 189,
+    "internal_name": "BGM_EVE_BOSS_01_OLD",
+    "internal_filename": "BGM_EVE_BOSS_01_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_BOSS_01_OLD",
+    "title_en": "BGM_EVE_BOSS_01_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_BOSS_01_OLD",
+      "candidate_title": "ボスバトル！",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ボスバトル！",
+      "en": ""
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_BOSS_01",
+          "en": "Battling the Boss",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "sky:15",
+          "en": "Boss Battle!",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:15",
+          "en": "Boss Battle!",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:15",
+          "en": "Boss Battle!",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_BOSS_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 25,
+    "internal_name": "BGM_EVE_BOSS_01",
+    "internal_filename": "BGM_EVE_BOSS_01.dspadpcm.bcstm",
+    "title_ja": "ボスバトル！ 子どもたちの冒険！",
+    "title_en": "Boss Battle: Children's Adventure!",
+    "jukebox_number": 25,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #025; English list order #025",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 57,
+    "internal_name": "BGM_EVE_BOSS_02_ROCK",
+    "internal_filename": "BGM_EVE_BOSS_02_ROCK.dspadpcm.bcstm",
+    "title_ja": "伝説ボスバトル！ ロックバージョン",
+    "title_en": "Legendary Boss Battle: Rock Version!",
+    "jukebox_number": 57,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #057; English list order #057",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 64,
+    "internal_name": "BGM_EVE_BOSS_02",
+    "internal_filename": "BGM_EVE_BOSS_02.dspadpcm.bcstm",
+    "title_ja": "ボスバトル！ 調査団の戦い！",
+    "title_en": "Boss Battle: Expedition Society Fight",
+    "jukebox_number": 64,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #064; English list order #064",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 67,
+    "internal_name": "BGM_EVE_BOSS_03",
+    "internal_filename": "BGM_EVE_BOSS_03.dspadpcm.bcstm",
+    "title_ja": "対決！ カザンのエンテイ！",
+    "title_en": "Showdown with a Volcanic Entei!",
+    "jukebox_number": 67,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #067; English list order #067",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 136,
+    "internal_name": "BGM_EVE_BOSS_04_OLD",
+    "internal_filename": "BGM_EVE_BOSS_04_OLD.dspadpcm.bcstm",
+    "title_ja": "伝説との戦い",
+    "title_en": "Battling Legends",
+    "jukebox_number": 136,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #136; English list order #136",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 101,
+    "internal_name": "BGM_EVE_BOSS_DARKMATTER_01",
+    "internal_filename": "BGM_EVE_BOSS_DARKMATTER_01.dspadpcm.bcstm",
+    "title_ja": "ダークマター戦 ファースト",
+    "title_en": "First Dark Matter Battle",
+    "jukebox_number": 101,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #101; English list order #101",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 106,
+    "internal_name": "BGM_EVE_BOSS_DARKMATTER_02",
+    "internal_filename": "BGM_EVE_BOSS_DARKMATTER_02.dspadpcm.bcstm",
+    "title_ja": "ダークマター戦 セカンド",
+    "title_en": "Second Dark Matter Battle",
+    "jukebox_number": 106,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #106; English list order #106",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 124,
+    "internal_name": "BGM_EVE_BOSS_DENSETSU",
+    "internal_filename": "BGM_EVE_BOSS_DENSETSU.dspadpcm.bcstm",
+    "title_ja": "ボスバトル！ 列強伝説！",
+    "title_en": "Boss Battle with Great Powers!",
+    "jukebox_number": 124,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #124; English list order #124",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 168,
+    "internal_name": "BGM_EVE_BOSS_HYOUSHOKU_01",
+    "internal_filename": "BGM_EVE_BOSS_HYOUSHOKU_01.dspadpcm.bcstm",
+    "title_ja": "氷触体戦 ファースト",
+    "title_en": "The Bittercold: First Battle",
+    "jukebox_number": 168,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #168; English list order #168",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 169,
+    "internal_name": "BGM_EVE_BOSS_HYOUSHOKU_02",
+    "internal_filename": "BGM_EVE_BOSS_HYOUSHOKU_02.dspadpcm.bcstm",
+    "title_ja": "氷触体戦 セカンド",
+    "title_en": "The Bittercold: Second Battle",
+    "jukebox_number": 169,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #169; English list order #169",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 94,
+    "internal_name": "BGM_EVE_BOSS_IBERUTARU",
+    "internal_filename": "BGM_EVE_BOSS_IBERUTARU.dspadpcm.bcstm",
+    "title_ja": "イベルタルたちとの戦い",
+    "title_en": "Fight with Yveltal and Others!",
+    "jukebox_number": 94,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #094; English list order #094",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 167,
+    "internal_name": "BGM_EVE_BOSS_KYUREMU",
+    "internal_filename": "BGM_EVE_BOSS_KYUREMU.dspadpcm.bcstm",
+    "title_ja": "キュレム！ 宿命の戦い！",
+    "title_en": "Clash with Kyurem!",
+    "jukebox_number": 167,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #167; English list order #167",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 186,
+    "internal_name": "BGM_EVE_BOSSAPPEAR",
+    "internal_filename": "BGM_EVE_BOSSAPPEAR.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_BOSSAPPEAR",
+    "title_en": "BGM_EVE_BOSSAPPEAR",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_BOSSAPPEAR",
+      "candidate_title": "運命を守るもの",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "運命を守るもの",
+      "en": "Guardian of Fate"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_BOSSAPPEAR",
+          "en": "Guardian of Fate",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_BOSSAPPEAR",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 188,
+    "internal_name": "BGM_EVE_CALM_01_OLD",
+    "internal_filename": "BGM_EVE_CALM_01_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_CALM_01_OLD",
+    "title_en": "BGM_EVE_CALM_01_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_CALM_01_OLD",
+      "candidate_title": "やさしさにふれて",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "やさしさにふれて",
+      "en": "Touched by Kindness"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_CALM_01",
+          "en": "Touched by Kindness",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_CALM_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 8,
+    "internal_name": "BGM_EVE_CALM_01",
+    "internal_filename": "BGM_EVE_CALM_01.dspadpcm.bcstm",
+    "title_ja": "ちょっとしたひと時に",
+    "title_en": "At Just Such a Moment",
+    "jukebox_number": 8,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #008; English list order #008",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 33,
+    "internal_name": "BGM_EVE_CALM_02",
+    "internal_filename": "BGM_EVE_CALM_02.dspadpcm.bcstm",
+    "title_ja": "ほのぼの",
+    "title_en": "Mellow",
+    "jukebox_number": 33,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #033; English list order #033",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 34,
+    "internal_name": "BGM_EVE_CALM_03",
+    "internal_filename": "BGM_EVE_CALM_03.dspadpcm.bcstm",
+    "title_ja": "おおらかな やさしさで",
+    "title_en": "With Big-Hearted Kindness",
+    "jukebox_number": 34,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #034; English list order #034",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 13,
+    "internal_name": "BGM_EVE_CHILDREN_01",
+    "internal_filename": "BGM_EVE_CHILDREN_01.dspadpcm.bcstm",
+    "title_ja": "村の子どもたち",
+    "title_en": "Children of Serene Village",
+    "jukebox_number": 13,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #013; English list order #013",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 21,
+    "internal_name": "BGM_EVE_CHILDREN_02",
+    "internal_filename": "BGM_EVE_CHILDREN_02.dspadpcm.bcstm",
+    "title_ja": "ヤンチャムとチョボマキ",
+    "title_en": "Pancham and Shelmet",
+    "jukebox_number": 21,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #021; English list order #021",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 16,
+    "internal_name": "BGM_EVE_CHILDREN_03",
+    "internal_filename": "BGM_EVE_CHILDREN_03.dspadpcm.bcstm",
+    "title_ja": "小さなもめごと",
+    "title_en": "A Little Kerfuffle",
+    "jukebox_number": 16,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #016; English list order #016",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 55,
+    "internal_name": "BGM_EVE_CHOUSADAN_01",
+    "internal_filename": "BGM_EVE_CHOUSADAN_01.dspadpcm.bcstm",
+    "title_ja": "進め！ ポケモン調査団！",
+    "title_en": "Onward, Expedition Society!",
+    "jukebox_number": 55,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #055; English list order #055",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 38,
+    "internal_name": "BGM_EVE_CHOUSADAN_02",
+    "internal_filename": "BGM_EVE_CHOUSADAN_02.dspadpcm.bcstm",
+    "title_ja": "さすらいのデンリュウ",
+    "title_en": "Wandering Ampharos",
+    "jukebox_number": 38,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #038; English list order #038",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 40,
+    "internal_name": "BGM_EVE_CHOUSADAN_03",
+    "internal_filename": "BGM_EVE_CHOUSADAN_03.dspadpcm.bcstm",
+    "title_ja": "調査団のあかし",
+    "title_en": "Expedition Society Crown",
+    "jukebox_number": 40,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #040; English list order #040",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 56,
+    "internal_name": "BGM_EVE_CHOUSADAN_04",
+    "internal_filename": "BGM_EVE_CHOUSADAN_04.dspadpcm.bcstm",
+    "title_ja": "ポケモン調査団 オルゴール",
+    "title_en": "Expedition Society: Music Box",
+    "jukebox_number": 56,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #056; English list order #056",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 69,
+    "internal_name": "BGM_EVE_CHOUSADAN_05",
+    "internal_filename": "BGM_EVE_CHOUSADAN_05.dspadpcm.bcstm",
+    "title_ja": "調査団の気持ちは同じ！",
+    "title_en": "Feelings of the Expedition Society",
+    "jukebox_number": 69,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #069; English list order #069",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 62,
+    "internal_name": "BGM_EVE_CHOUSADAN_06",
+    "internal_filename": "BGM_EVE_CHOUSADAN_06.dspadpcm.bcstm",
+    "title_ja": "立ち向かうは調査団のほこり",
+    "title_en": "Resilience of the Expedition Society",
+    "jukebox_number": 62,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #062; English list order #062",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 29,
+    "internal_name": "BGM_EVE_CHUKEI",
+    "internal_filename": "BGM_EVE_CHUKEI.dspadpcm.bcstm",
+    "title_ja": "冒険のとちゅうで",
+    "title_en": "During an Adventure",
+    "jukebox_number": 29,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #029; English list order #029",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 183,
+    "internal_name": "BGM_EVE_CLEAR",
+    "internal_filename": "BGM_EVE_CLEAR.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_CLEAR",
+    "title_en": "BGM_EVE_CLEAR",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_CLEAR",
+      "candidate_title": "いらいクリア！",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "いらいクリア！",
+      "en": "Great Job!"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_CLEAR",
+          "en": "Great Job!",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_CLEAR",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 184,
+    "internal_name": "BGM_EVE_COMICAL",
+    "internal_filename": "BGM_EVE_COMICAL.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_COMICAL",
+    "title_en": "BGM_EVE_COMICAL",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_COMICAL",
+      "candidate_title": "みんな なんなんだよ……",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "みんな なんなんだよ……",
+      "en": "What's Wrong with Everyone?"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_COMICAL",
+          "en": "What's Wrong with Everyone?",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_COMICAL",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 206,
+    "internal_name": "BGM_EVE_DOGFIGHT",
+    "internal_filename": "BGM_EVE_DOGFIGHT.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_DOGFIGHT",
+    "title_en": "BGM_EVE_DOGFIGHT",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_DOGFIGHT",
+      "candidate_title": "決戦！ 風穴の丘！",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "決戦！ 風穴の丘！",
+      "en": "The Heroes of Holehills"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_DOGFIGHT",
+          "en": "The Heroes of Holehills",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_DOGFIGHT",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 108,
+    "internal_name": "BGM_EVE_ENDING_01",
+    "internal_filename": "BGM_EVE_ENDING_01.dspadpcm.bcstm",
+    "title_ja": "こ…ここは……？",
+    "title_en": "Wh-where Am I...?",
+    "jukebox_number": 108,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #108; English list order #108",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 109,
+    "internal_name": "BGM_EVE_ENDING_02",
+    "internal_filename": "BGM_EVE_ENDING_02.dspadpcm.bcstm",
+    "title_ja": "復活！ 生命の木！",
+    "title_en": "Tree of Life Revived!",
+    "jukebox_number": 109,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #109; English list order #109",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 110,
+    "internal_name": "BGM_EVE_ENDING_03",
+    "internal_filename": "BGM_EVE_ENDING_03.dspadpcm.bcstm",
+    "title_ja": "世界が守られたよろこびで",
+    "title_en": "Rejoice, the World Is Saved!",
+    "jukebox_number": 110,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #110; English list order #110",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 111,
+    "internal_name": "BGM_EVE_ENDING_04",
+    "internal_filename": "BGM_EVE_ENDING_04.dspadpcm.bcstm",
+    "title_ja": "おだやか村へ帰ろう",
+    "title_en": "Heading Home to Serene Village",
+    "jukebox_number": 111,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #111; English list order #111",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 112,
+    "internal_name": "BGM_EVE_ENDING_05_MIX",
+    "internal_filename": "BGM_EVE_ENDING_05_MIX.dspadpcm.bcstm",
+    "title_ja": "おかえり！ そしてありがとう！",
+    "title_en": "Welcome Home and Thanks!",
+    "jukebox_number": 112,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #112; English list order #112",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 225,
+    "internal_name": "BGM_EVE_ENDING_05",
+    "internal_filename": "BGM_EVE_ENDING_05.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_ENDING_05",
+    "title_en": "BGM_EVE_ENDING_05",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_ENDING_05",
+      "candidate_title": "帰郷場面の音楽",
+      "evidence": "音高特徴の全長寄り比較。編曲・同一曲は未確定 / 静的再生指示あり、実行未確認 / script/event/main26/030_odayakamurahe/odayakamurahe.lua:2053 PlayBgm | script/event/main26/030_odayakamurahe/odayakamurahe.lua:2192 PlayBgm | script/event/main26/030_odayakamurahe/odayakamurahe.lua:892 PauseBgm | script/event/main26/030_odayakamurahe/odayakamurahe.lua:892 PlayBgm",
+      "source": "場面名による仮題"
+    },
+    "display_titles": {
+      "jp": "帰郷場面の音楽",
+      "en": "Homecoming Scene 1"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 226,
+    "internal_name": "BGM_EVE_ENDING_06",
+    "internal_filename": "BGM_EVE_ENDING_06.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_ENDING_06",
+    "title_en": "BGM_EVE_ENDING_06",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_ENDING_06",
+      "candidate_title": "帰郷場面の音楽",
+      "evidence": "複数3秒区間の波形相関。全曲同一・名称は未確定 / 静的再生指示あり、実行未確認 / script/event/main26/030_odayakamurahe/odayakamurahe.lua:892 FadeOutBgm | script/event/main26/030_odayakamurahe/odayakamurahe.lua:892 PauseBgm | script/event/main26/030_odayakamurahe/odayakamurahe.lua:892 PlayBgm",
+      "source": "場面名による仮題"
+    },
+    "display_titles": {
+      "jp": "帰郷場面の音楽",
+      "en": "Homecoming Scene 2"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 113,
+    "internal_name": "BGM_EVE_ENDING_07",
+    "internal_filename": "BGM_EVE_ENDING_07.dspadpcm.bcstm",
+    "title_ja": "光に包まれて……",
+    "title_en": "Enveloped in Light...",
+    "jukebox_number": 113,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #113; English list order #113",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 114,
+    "internal_name": "BGM_EVE_ENDING_08",
+    "internal_filename": "BGM_EVE_ENDING_08.dspadpcm.bcstm",
+    "title_ja": "別れの時",
+    "title_en": "Time to Part Ways",
+    "jukebox_number": 114,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #114; English list order #114",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 116,
+    "internal_name": "BGM_EVE_EPILOGUE",
+    "internal_filename": "BGM_EVE_EPILOGUE.dspadpcm.bcstm",
+    "title_ja": "エピローグ",
+    "title_en": "Epilogue",
+    "jukebox_number": 116,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #116; English list order #116",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 24,
+    "internal_name": "BGM_EVE_FEAR_01",
+    "internal_filename": "BGM_EVE_FEAR_01.dspadpcm.bcstm",
+    "title_ja": "せまるきょうふ",
+    "title_en": "The Coming Danger",
+    "jukebox_number": 24,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #024; English list order #024",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 194,
+    "internal_name": "BGM_EVE_FEAR_02",
+    "internal_filename": "BGM_EVE_FEAR_02.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_FEAR_02",
+    "title_en": "BGM_EVE_FEAR_02",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_FEAR_02",
+      "candidate_title": "キュレム接近！",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "キュレム接近！",
+      "en": "Confronting Kyurem"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_FEAR_02",
+          "en": "Confronting Kyurem",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_FEAR_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 61,
+    "internal_name": "BGM_EVE_FEAR_03",
+    "internal_filename": "BGM_EVE_FEAR_03.dspadpcm.bcstm",
+    "title_ja": "せまるきょうふ アレンジ１",
+    "title_en": "The Coming Danger: Arrangement 1",
+    "jukebox_number": 61,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #061; English list order #061",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 182,
+    "internal_name": "BGM_EVE_FUON_01_OLD",
+    "internal_filename": "BGM_EVE_FUON_01_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_FUON_01_OLD",
+    "title_en": "BGM_EVE_FUON_01_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_FUON_01_OLD",
+      "candidate_title": "やみにまぎれて",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "やみにまぎれて",
+      "en": "Hiding in the Shadows"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_FUON_01",
+          "en": "Hiding in the Shadows",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_FUON_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 43,
+    "internal_name": "BGM_EVE_FUON_01",
+    "internal_filename": "BGM_EVE_FUON_01.dspadpcm.bcstm",
+    "title_ja": "学校の見回りで",
+    "title_en": "On Patrol at the School",
+    "jukebox_number": 43,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #043; English list order #043",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 185,
+    "internal_name": "BGM_EVE_FUON_02_OLD",
+    "internal_filename": "BGM_EVE_FUON_02_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_FUON_02_OLD",
+    "title_en": "BGM_EVE_FUON_02_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_FUON_02_OLD",
+      "candidate_title": "やみにまぎれて",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認 / 非公式Wikiでは未使用と報告",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "やみにまぎれて",
+      "en": "An Eerie Chill"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_FUON_02",
+          "en": "An Eerie Chill",
+          "basis": "6 sampled waveform windows; correlation 1.0, lag spread 0"
+        }
+      ],
+      "note": "GTIの6区間で波形一致。全長一致およびPSMD公式名は未確認。",
+      "waveform_reference": "GTI:BGM_EVE_FUON_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 44,
+    "internal_name": "BGM_EVE_FUON_02",
+    "internal_filename": "BGM_EVE_FUON_02.dspadpcm.bcstm",
+    "title_ja": "あついよぉ……",
+    "title_en": "So Hot...",
+    "jukebox_number": 44,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #044; English list order #044",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 45,
+    "internal_name": "BGM_EVE_FUON_03",
+    "internal_filename": "BGM_EVE_FUON_03.dspadpcm.bcstm",
+    "title_ja": "おそろしい影",
+    "title_en": "Terrifying Shadow",
+    "jukebox_number": 45,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #045; English list order #045",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 19,
+    "internal_name": "BGM_EVE_GAKKOU_01",
+    "internal_filename": "BGM_EVE_GAKKOU_01.dspadpcm.bcstm",
+    "title_ja": "学校にいこう！",
+    "title_en": "Let's Go to School!",
+    "jukebox_number": 19,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #019; English list order #019",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 20,
+    "internal_name": "BGM_EVE_GAKKOU_02",
+    "internal_filename": "BGM_EVE_GAKKOU_02.dspadpcm.bcstm",
+    "title_ja": "帰り道",
+    "title_en": "The Way Home",
+    "jukebox_number": 20,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #020; English list order #020",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 31,
+    "internal_name": "BGM_EVE_GAKKOU_03",
+    "internal_filename": "BGM_EVE_GAKKOU_03.dspadpcm.bcstm",
+    "title_ja": "ミルホッグ教頭先生のテーマ",
+    "title_en": "Vice Principal Watchog's Theme",
+    "jukebox_number": 31,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #031; English list order #031",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 196,
+    "internal_name": "BGM_EVE_GOODNIGHT",
+    "internal_filename": "BGM_EVE_GOODNIGHT.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_GOODNIGHT",
+    "title_en": "BGM_EVE_GOODNIGHT",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_GOODNIGHT",
+      "candidate_title": "おやすみなさい",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "おやすみなさい",
+      "en": "Good Night"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_GOODNIGHT",
+          "en": "Good Night",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "sky:70",
+          "en": "Goodnight",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:70",
+          "en": "Goodnight",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:70",
+          "en": "Goodnight",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_GOODNIGHT",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 26,
+    "internal_name": "BGM_EVE_HAPPY",
+    "internal_filename": "BGM_EVE_HAPPY.dspadpcm.bcstm",
+    "title_ja": "心の中の宝物",
+    "title_en": "Treasure within Your Heart",
+    "jukebox_number": 26,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #026; English list order #026",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 66,
+    "internal_name": "BGM_EVE_HENSHIN_AFTER",
+    "internal_filename": "BGM_EVE_HENSHIN_AFTER.dspadpcm.bcstm",
+    "title_ja": "進化のちから",
+    "title_en": "Power of Evolution",
+    "jukebox_number": 66,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #066; English list order #066",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 65,
+    "internal_name": "BGM_EVE_HENSHIN",
+    "internal_filename": "BGM_EVE_HENSHIN.dspadpcm.bcstm",
+    "title_ja": "スカーフのナゾ！？ 超進化！",
+    "title_en": "The Mystery of the Scarf?! Evolution!",
+    "jukebox_number": 65,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #065; English list order #065",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 86,
+    "internal_name": "BGM_EVE_KIBOUNOTOBIRA_INTRO",
+    "internal_filename": "BGM_EVE_KIBOUNOTOBIRA_INTRO.dspadpcm.bcstm",
+    "title_ja": "三聖獣の決意",
+    "title_en": "Resolve of a Legendary Trio",
+    "jukebox_number": 86,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #086; English list order #086",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 87,
+    "internal_name": "BGM_EVE_KIBOUNOTOBIRA",
+    "internal_filename": "BGM_EVE_KIBOUNOTOBIRA.dspadpcm.bcstm",
+    "title_ja": "たくされた希望",
+    "title_en": "Entrusted Hope",
+    "jukebox_number": 87,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #087; English list order #087",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 73,
+    "internal_name": "BGM_EVE_KODAIMOJI",
+    "internal_filename": "BGM_EVE_KODAIMOJI.dspadpcm.bcstm",
+    "title_ja": "残された古代文字",
+    "title_en": "Ancient Letters Left Behind",
+    "jukebox_number": 73,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #073; English list order #073",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 90,
+    "internal_name": "BGM_EVE_KOKUHAKU",
+    "internal_filename": "BGM_EVE_KOKUHAKU.dspadpcm.bcstm",
+    "title_ja": "失われた記憶の秘密",
+    "title_en": "The Secret of the Lost Memory",
+    "jukebox_number": 90,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #090; English list order #090",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 12,
+    "internal_name": "BGM_EVE_KONOHANANOIE",
+    "internal_filename": "BGM_EVE_KONOHANANOIE.dspadpcm.bcstm",
+    "title_ja": "コノハナの家",
+    "title_en": "Nuzleaf's House",
+    "jukebox_number": 12,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #012; English list order #012",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 68,
+    "internal_name": "BGM_EVE_KONOSEKAIDE",
+    "internal_filename": "BGM_EVE_KONOSEKAIDE.dspadpcm.bcstm",
+    "title_ja": "この世界で起きていること",
+    "title_en": "Things Happening in This World",
+    "jukebox_number": 68,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #068; English list order #068",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 77,
+    "internal_name": "BGM_EVE_KYOMUNOSEKAI",
+    "internal_filename": "BGM_EVE_KYOMUNOSEKAI.dspadpcm.bcstm",
+    "title_ja": "虚無の世界",
+    "title_en": "Voidlands",
+    "jukebox_number": 77,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #077; English list order #077",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 102,
+    "internal_name": "BGM_EVE_KYUUCHI",
+    "internal_filename": "BGM_EVE_KYUUCHI.dspadpcm.bcstm",
+    "title_ja": "再生！ ダークマター！",
+    "title_en": "Dark Matter Reborn!",
+    "jukebox_number": 102,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #102; English list order #102",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 205,
+    "internal_name": "BGM_EVE_METAMORPHOSIS_02",
+    "internal_filename": "BGM_EVE_METAMORPHOSIS_02.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_METAMORPHOSIS_02",
+    "title_en": "BGM_EVE_METAMORPHOSIS_02",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_METAMORPHOSIS_02",
+      "candidate_title": "不思議な世界",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "不思議な世界",
+      "en": "A Mysterious World"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_METAMORPHOSIS_02",
+          "en": "A Mysterious World",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_METAMORPHOSIS_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 207,
+    "internal_name": "BGM_EVE_METAMORPHOSIS",
+    "internal_filename": "BGM_EVE_METAMORPHOSIS.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_METAMORPHOSIS",
+    "title_en": "BGM_EVE_METAMORPHOSIS",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_METAMORPHOSIS",
+      "candidate_title": "すがたが……ポケモンに……",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "すがたが……ポケモンに……",
+      "en": "I Look Like a Pokémon!"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_METAMORPHOSIS",
+          "en": "I Look Like a Pokémon!",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_METAMORPHOSIS",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 74,
+    "internal_name": "BGM_EVE_NANIKAGACHIGAU",
+    "internal_filename": "BGM_EVE_NANIKAGACHIGAU.dspadpcm.bcstm",
+    "title_ja": "なにかが…ちがう……！？",
+    "title_en": "Something Is Amiss...",
+    "jukebox_number": 74,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #074; English list order #074",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 187,
+    "internal_name": "BGM_EVE_NAZO_01_OLD",
+    "internal_filename": "BGM_EVE_NAZO_01_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_NAZO_01_OLD",
+    "title_en": "BGM_EVE_NAZO_01_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_NAZO_01_OLD",
+      "candidate_title": "夢の中の声",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "夢の中の声",
+      "en": "The Voice in the Dreams"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_NAZO_01",
+          "en": "The Voice in the Dreams",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_NAZO_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 42,
+    "internal_name": "BGM_EVE_NAZO_01",
+    "internal_filename": "BGM_EVE_NAZO_01.dspadpcm.bcstm",
+    "title_ja": "夜の学校のウワサ",
+    "title_en": "School's Rumors at Night",
+    "jukebox_number": 42,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #042; English list order #042",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 177,
+    "internal_name": "BGM_EVE_NAZO_02_OLD",
+    "internal_filename": "BGM_EVE_NAZO_02_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_NAZO_02_OLD",
+    "title_en": "BGM_EVE_NAZO_02_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_NAZO_02_OLD",
+      "candidate_title": "宿場町の大工",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "宿場町の大工",
+      "en": "The Carpenter of Post Town"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_NAZO_02",
+          "en": "The Carpenter of Post Town",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_NAZO_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 46,
+    "internal_name": "BGM_EVE_NAZO_02",
+    "internal_filename": "BGM_EVE_NAZO_02.dspadpcm.bcstm",
+    "title_ja": "青白い火",
+    "title_en": "Pale Flame",
+    "jukebox_number": 46,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #046; English list order #046",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 173,
+    "internal_name": "BGM_EVE_NAZO_03_OLD",
+    "internal_filename": "BGM_EVE_NAZO_03_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_NAZO_03_OLD",
+    "title_en": "BGM_EVE_NAZO_03_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_NAZO_03_OLD",
+      "candidate_title": "ヘンだよね……？",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ヘンだよね……？",
+      "en": "That Is Odd..."
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_NAZO_03",
+          "en": "That Is Odd...",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_NAZO_03",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 36,
+    "internal_name": "BGM_EVE_NAZO_03",
+    "internal_filename": "BGM_EVE_NAZO_03.dspadpcm.bcstm",
+    "title_ja": "いったい どこに……？",
+    "title_en": "Just Where?!",
+    "jukebox_number": 36,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #036; English list order #036",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 60,
+    "internal_name": "BGM_EVE_NAZO_04",
+    "internal_filename": "BGM_EVE_NAZO_04.dspadpcm.bcstm",
+    "title_ja": "石化のなぞ",
+    "title_en": "Mystery of Fossils",
+    "jukebox_number": 60,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #060; English list order #060",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 15,
+    "internal_name": "BGM_EVE_ODAYAKA_01",
+    "internal_filename": "BGM_EVE_ODAYAKA_01.dspadpcm.bcstm",
+    "title_ja": "おだやか村",
+    "title_en": "Serene Village",
+    "jukebox_number": 15,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #015; English list order #015",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 41,
+    "internal_name": "BGM_EVE_ODAYAKA_02",
+    "internal_filename": "BGM_EVE_ODAYAKA_02.dspadpcm.bcstm",
+    "title_ja": "しずかな夜",
+    "title_en": "Quiet Night",
+    "jukebox_number": 41,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #041; English list order #041",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 204,
+    "internal_name": "BGM_EVE_OFFENSIV_02",
+    "internal_filename": "BGM_EVE_OFFENSIV_02.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_OFFENSIV_02",
+    "title_en": "BGM_EVE_OFFENSIV_02",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_OFFENSIV_02",
+      "candidate_title": "ポケモンの仲間達",
+      "evidence": "複数3秒区間の波形相関。全曲同一・名称は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ポケモンの仲間達",
+      "en": "Pokémon Friends"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_OFFENSIV_02",
+          "en": "Pokémon Friends",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_OFFENSIV_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 176,
+    "internal_name": "BGM_EVE_OKUSOKO_01_OLD",
+    "internal_filename": "BGM_EVE_OKUSOKO_01_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_OKUSOKO_01_OLD",
+    "title_en": "BGM_EVE_OKUSOKO_01_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_OKUSOKO_01_OLD",
+      "candidate_title": "奥底にひそむもの",
+      "evidence": "音高特徴の全長寄り比較。編曲・同一曲は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "奥底にひそむもの",
+      "en": ""
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_OKUSOKO_01",
+          "en": "Mysteries Within",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "RT",
+          "id": "BGM_DUN_EVENTFLOOR_01",
+          "en": "In the Depths of the Pit",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_OKUSOKO_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 18,
+    "internal_name": "BGM_EVE_OKUSOKO_01",
+    "internal_filename": "BGM_EVE_OKUSOKO_01.dspadpcm.bcstm",
+    "title_ja": "奥底にひそむもの",
+    "title_en": "Mysteries Within",
+    "jukebox_number": 18,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #018; English list order #018",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 178,
+    "internal_name": "BGM_EVE_OKUSOKO_02_OLD",
+    "internal_filename": "BGM_EVE_OKUSOKO_02_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_OKUSOKO_02_OLD",
+    "title_en": "BGM_EVE_OKUSOKO_02_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_OKUSOKO_02_OLD",
+      "candidate_title": "奥底にひそむもの アレンジ１",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "奥底にひそむもの アレンジ１",
+      "en": "Mysteries Within: Arrangement 1"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_OKUSOKO_02",
+          "en": "Mysteries Within: Arrangement 1",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_OKUSOKO_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 71,
+    "internal_name": "BGM_EVE_OKUSOKO_02",
+    "internal_filename": "BGM_EVE_OKUSOKO_02.dspadpcm.bcstm",
+    "title_ja": "奥底にひそむもの アレンジ１",
+    "title_en": "Mysteries Within: Arrangement 1",
+    "jukebox_number": 71,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #071; English list order #071",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 181,
+    "internal_name": "BGM_EVE_OKUSOKO_03_OLD",
+    "internal_filename": "BGM_EVE_OKUSOKO_03_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_OKUSOKO_03_OLD",
+    "title_en": "BGM_EVE_OKUSOKO_03_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_OKUSOKO_03_OLD",
+      "candidate_title": "奥底にひそむもの アレンジ２",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "奥底にひそむもの アレンジ２",
+      "en": "Mysteries Within: Arrangement 2"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_OKUSOKO_03",
+          "en": "Mysteries Within: Arrangement 2",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_OKUSOKO_03",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 85,
+    "internal_name": "BGM_EVE_OKUSOKO_03",
+    "internal_filename": "BGM_EVE_OKUSOKO_03.dspadpcm.bcstm",
+    "title_ja": "奥底にひそむもの アレンジ２",
+    "title_en": "Mysteries Within: Arrangement 2",
+    "jukebox_number": 85,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #085; English list order #085",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 104,
+    "internal_name": "BGM_EVE_OKUSOKO_04",
+    "internal_filename": "BGM_EVE_OKUSOKO_04.dspadpcm.bcstm",
+    "title_ja": "奥底にひそむもの アレンジ３",
+    "title_en": "Mysteries Within: Arrangement 3",
+    "jukebox_number": 104,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #104; English list order #104",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 100,
+    "internal_name": "BGM_EVE_POKEMON_NO_CHIKARA_02",
+    "internal_filename": "BGM_EVE_POKEMON_NO_CHIKARA_02.dspadpcm.bcstm",
+    "title_ja": "かならず…たおすから！",
+    "title_en": "We'll Definitely...Take You Down!",
+    "jukebox_number": 100,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #100; English list order #100",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 217,
+    "internal_name": "BGM_EVE_POKEMON_NO_CHIKARA_03",
+    "internal_filename": "BGM_EVE_POKEMON_NO_CHIKARA_03.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_POKEMON_NO_CHIKARA_03",
+    "title_en": "BGM_EVE_POKEMON_NO_CHIKARA_03",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_POKEMON_NO_CHIKARA_03",
+      "candidate_title": "",
+      "evidence": "収録あり、使用未確認 / 非公式Wikiでは未使用と報告",
+      "source": ""
+    },
+    "display_titles": {
+      "jp": "かならず…たおすから！ 2(未使用)",
+      "en": "We'll Definitely… Take You Down! 2(Unused)"
+    },
+    "title_provenance": {
+      "english": "user_excel",
+      "reference_matches": [],
+      "note": "本人入力を確認し末尾の誤入力を削除",
+      "waveform_reference": "",
+      "waveform_min_correlation": ""
+    }
+  },
+  {
+    "internal_id": 97,
+    "internal_name": "BGM_EVE_POKEMON_NO_CHIKARA",
+    "internal_filename": "BGM_EVE_POKEMON_NO_CHIKARA.dspadpcm.bcstm",
+    "title_ja": "ポケモンたちのちから",
+    "title_en": "Power of Pokémon",
+    "jukebox_number": 97,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #097; English list order #097",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 79,
+    "internal_name": "BGM_EVE_SAD",
+    "internal_filename": "BGM_EVE_SAD.dspadpcm.bcstm",
+    "title_ja": "悲しみの中で",
+    "title_en": "Within the Sadness",
+    "jukebox_number": 79,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #079; English list order #079",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 83,
+    "internal_name": "BGM_EVE_SANSEIJUU",
+    "internal_filename": "BGM_EVE_SANSEIJUU.dspadpcm.bcstm",
+    "title_ja": "伝説の三聖獣",
+    "title_en": "A Trio of Sacred Legends",
+    "jukebox_number": 83,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #083; English list order #083",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 10,
+    "internal_name": "BGM_EVE_SCENERY",
+    "internal_filename": "BGM_EVE_SCENERY.dspadpcm.bcstm",
+    "title_ja": "山を越えて",
+    "title_en": "Over the Mountains",
+    "jukebox_number": 10,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #010; English list order #010",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 3,
+    "internal_name": "BGM_EVE_SHINPI",
+    "internal_filename": "BGM_EVE_SHINPI.dspadpcm.bcstm",
+    "title_ja": "ようこそ！ ポケモンたちの世界へ！",
+    "title_en": "Welcome to the World of Pokémon!",
+    "jukebox_number": 3,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #003; English list order #003",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 115,
+    "internal_name": "BGM_EVE_STAFFCREDIT",
+    "internal_filename": "BGM_EVE_STAFFCREDIT.dspadpcm.bcstm",
+    "title_ja": "エンディング",
+    "title_en": "The End",
+    "jukebox_number": 115,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #115; English list order #115",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 50,
+    "internal_name": "BGM_EVE_TABIDACHI_01",
+    "internal_filename": "BGM_EVE_TABIDACHI_01.dspadpcm.bcstm",
+    "title_ja": "子どもたちが見送りに……",
+    "title_en": "Children Came to See Us Off...",
+    "jukebox_number": 50,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #050; English list order #050",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 51,
+    "internal_name": "BGM_EVE_TABIDACHI_02",
+    "internal_filename": "BGM_EVE_TABIDACHI_02.dspadpcm.bcstm",
+    "title_ja": "旅立ちの時",
+    "title_en": "Time to Set Out",
+    "jukebox_number": 51,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #051; English list order #051",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 180,
+    "internal_name": "BGM_EVE_TENSION_01_OLD",
+    "internal_filename": "BGM_EVE_TENSION_01_OLD.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_TENSION_01_OLD",
+    "title_en": "BGM_EVE_TENSION_01_OLD",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_TENSION_01_OLD",
+      "candidate_title": "暗がりの中で……",
+      "evidence": "同じ内部名の系統。音響同一性は未確定 / 収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "暗がりの中で……",
+      "en": "In the Dark"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_TENSION_01",
+          "en": "In the Dark",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_TENSION_01",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 5,
+    "internal_name": "BGM_EVE_TENSION_01",
+    "internal_filename": "BGM_EVE_TENSION_01.dspadpcm.bcstm",
+    "title_ja": "なんでいきなりっ！？",
+    "title_en": "Why, All of a Sudden?!",
+    "jukebox_number": 5,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #005; English list order #005",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 72,
+    "internal_name": "BGM_EVE_TENSION_02",
+    "internal_filename": "BGM_EVE_TENSION_02.dspadpcm.bcstm",
+    "title_ja": "たいへんだっ！！",
+    "title_en": "Oh No! This Is Bad!",
+    "jukebox_number": 72,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #072; English list order #072",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 76,
+    "internal_name": "BGM_EVE_THEME_DARKMATTER_01",
+    "internal_filename": "BGM_EVE_THEME_DARKMATTER_01.dspadpcm.bcstm",
+    "title_ja": "スベテノポケモンニ告グッ！",
+    "title_en": "A Warning to All Pokémon!",
+    "jukebox_number": 76,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #076; English list order #076",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 82,
+    "internal_name": "BGM_EVE_THEME_DARKMATTER_02",
+    "internal_filename": "BGM_EVE_THEME_DARKMATTER_02.dspadpcm.bcstm",
+    "title_ja": "虚無の影",
+    "title_en": "Void Shadows",
+    "jukebox_number": 82,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #082; English list order #082",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 75,
+    "internal_name": "BGM_EVE_THEME_DARKMATTER_03",
+    "internal_filename": "BGM_EVE_THEME_DARKMATTER_03.dspadpcm.bcstm",
+    "title_ja": "急襲！ イベルタル！",
+    "title_en": "Surprise Attack: Yveltal!",
+    "jukebox_number": 75,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #075; English list order #075",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 93,
+    "internal_name": "BGM_EVE_THEME_LIFETREE_03",
+    "internal_filename": "BGM_EVE_THEME_LIFETREE_03.dspadpcm.bcstm",
+    "title_ja": "かれた生命の木",
+    "title_en": "Withered Tree of Life",
+    "jukebox_number": 93,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #093; English list order #093",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 91,
+    "internal_name": "BGM_EVE_THEME_LIFETREE_04",
+    "internal_filename": "BGM_EVE_THEME_LIFETREE_04.dspadpcm.bcstm",
+    "title_ja": "生命の木 南の島",
+    "title_en": "Tree of Life: Island of the South",
+    "jukebox_number": 91,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #091; English list order #091",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 27,
+    "internal_name": "BGM_EVE_THEME_PARTNER_01",
+    "internal_filename": "BGM_EVE_THEME_PARTNER_01.dspadpcm.bcstm",
+    "title_ja": "パートナーのテーマ",
+    "title_en": "Partner's Theme",
+    "jukebox_number": 27,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #027; English list order #027",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 30,
+    "internal_name": "BGM_EVE_THEME_PARTNER_02",
+    "internal_filename": "BGM_EVE_THEME_PARTNER_02.dspadpcm.bcstm",
+    "title_ja": "くじけない あきらめない",
+    "title_en": "No Frustration, No Giving Up",
+    "jukebox_number": 30,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #030; English list order #030",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 48,
+    "internal_name": "BGM_EVE_THEME_PARTNER_03",
+    "internal_filename": "BGM_EVE_THEME_PARTNER_03.dspadpcm.bcstm",
+    "title_ja": "パートナーのテーマ オルゴール",
+    "title_en": "Partner's Theme: Music Box",
+    "jukebox_number": 48,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #048; English list order #048",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 11,
+    "internal_name": "BGM_EVE_TITLECATCH",
+    "internal_filename": "BGM_EVE_TITLECATCH.dspadpcm.bcstm",
+    "title_ja": "タイトルキャッチ",
+    "title_en": "Title Theme",
+    "jukebox_number": 11,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #011; English list order #011",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 95,
+    "internal_name": "BGM_EVE_TODOKU",
+    "internal_filename": "BGM_EVE_TODOKU.dspadpcm.bcstm",
+    "title_ja": "とどく！",
+    "title_en": "Make It!",
+    "jukebox_number": 95,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #095; English list order #095",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 202,
+    "internal_name": "BGM_EVE_TORIDE",
+    "internal_filename": "BGM_EVE_TORIDE.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_TORIDE",
+    "title_en": "BGM_EVE_TORIDE",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_TORIDE",
+      "candidate_title": "しかけられたワナ",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "しかけられたワナ",
+      "en": "The Trap Is Set"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_TORIDE",
+          "en": "The Trap Is Set",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_TORIDE",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 179,
+    "internal_name": "BGM_EVE_UNIVERSE_01",
+    "internal_filename": "BGM_EVE_UNIVERSE_01.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_UNIVERSE_01",
+    "title_en": "BGM_EVE_UNIVERSE_01",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_UNIVERSE_01",
+      "candidate_title": "この星に生きるもの・場面音",
+      "evidence": "静的再生指示あり、実行未確認 / script/event/main01/010_konohoshiniikirumono/konohoshiniikirumono.lua:41 PlayEnv | script/event/main01/010_konohoshiniikirumono/konohoshiniikirumono.lua:95 PlayEnv | script/event/main25/060_darkmatter1boss1st/darkmatter1boss1st.lua:193 FadeInBgm | script/event/main25/090_darkmatter2boss/darkmatter2boss.lua:29 FadeInBgm | script/event/main25/100_darkmatter2bossyarareta/darkmatter2bossyarareta.lua:25 PlayBgm | timeline前後文: FM_DG25_RELAYPOINT02",
+      "source": "場面名による仮題"
+    },
+    "display_titles": {
+      "jp": "この星に生きるもの・場面音",
+      "en": "Things That Live on This Planet (Scene)"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 4,
+    "internal_name": "BGM_EVE_UNIVERSE_02",
+    "internal_filename": "BGM_EVE_UNIVERSE_02.dspadpcm.bcstm",
+    "title_ja": "この星に生きるもの",
+    "title_en": "Things That Live on This Planet",
+    "jukebox_number": 4,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #004; English list order #004",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 190,
+    "internal_name": "BGM_EVE_UNIVERSE_03",
+    "internal_filename": "BGM_EVE_UNIVERSE_03.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_UNIVERSE_03",
+    "title_en": "BGM_EVE_UNIVERSE_03",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_UNIVERSE_03",
+      "candidate_title": "決着の場面音",
+      "evidence": "静的再生指示あり、実行未確認 / script/event/main26/010_kecchaku/kecchaku.lua:197 FadeInEnv",
+      "source": "場面名による仮題"
+    },
+    "display_titles": {
+      "jp": "決着の場面音",
+      "en": "Final Showdown (Scene)"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 107,
+    "internal_name": "BGM_EVE_UNIVERSE_04",
+    "internal_filename": "BGM_EVE_UNIVERSE_04.dspadpcm.bcstm",
+    "title_ja": "なくならぬ負の感情",
+    "title_en": "A Bad Feeling That Won't Go Away",
+    "jukebox_number": 107,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #107; English list order #107",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 195,
+    "internal_name": "BGM_EVE_UNIVERSE_05",
+    "internal_filename": "BGM_EVE_UNIVERSE_05.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_UNIVERSE_05",
+    "title_en": "BGM_EVE_UNIVERSE_05",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_UNIVERSE_05",
+      "candidate_title": "ダークマター戦の場面音",
+      "evidence": "静的再生指示あり、実行未確認 / script/event/main25/090_darkmatter2boss/darkmatter2boss.lua:1277 FadeInEnv",
+      "source": "場面名による仮題"
+    },
+    "display_titles": {
+      "jp": "ダークマター戦の場面音",
+      "en": "Dark Matter Battle (Scene)"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 54,
+    "internal_name": "BGM_EVE_WAIWAITOWN_01",
+    "internal_filename": "BGM_EVE_WAIWAITOWN_01.dspadpcm.bcstm",
+    "title_ja": "ワイワイタウン",
+    "title_en": "Lively Town",
+    "jukebox_number": 54,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #054; English list order #054",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 103,
+    "internal_name": "BGM_EVE_YOWAKUTEMO_AGAKU",
+    "internal_filename": "BGM_EVE_YOWAKUTEMO_AGAKU.dspadpcm.bcstm",
+    "title_ja": "弱くても あがくだけだッ！",
+    "title_en": "Even if You're Weak, Struggle!",
+    "jukebox_number": 103,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #103; English list order #103",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 14,
+    "internal_name": "BGM_EVE_ZANNEN_01",
+    "internal_filename": "BGM_EVE_ZANNEN_01.dspadpcm.bcstm",
+    "title_ja": "わわわわわっ！！",
+    "title_en": "Whoa!",
+    "jukebox_number": 14,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #014; English list order #014",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 22,
+    "internal_name": "BGM_EVE_ZANNEN_02",
+    "internal_filename": "BGM_EVE_ZANNEN_02.dspadpcm.bcstm",
+    "title_ja": "おこられる",
+    "title_en": "Getting Scolded",
+    "jukebox_number": 22,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #022; English list order #022",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 9,
+    "internal_name": "BGM_EVE_ZANNEN_03",
+    "internal_filename": "BGM_EVE_ZANNEN_03.dspadpcm.bcstm",
+    "title_ja": "しかたない……",
+    "title_en": "It Is What It Is...",
+    "jukebox_number": 9,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #009; English list order #009",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 35,
+    "internal_name": "BGM_EVE_ZANNEN_04",
+    "internal_filename": "BGM_EVE_ZANNEN_04.dspadpcm.bcstm",
+    "title_ja": "どうしよう……",
+    "title_en": "What to Do...",
+    "jukebox_number": 35,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #035; English list order #035",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 224,
+    "internal_name": "BGM_EVE_ZETSUBOU_RETURN",
+    "internal_filename": "BGM_EVE_ZETSUBOU_RETURN.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_EVE_ZETSUBOU_RETURN",
+    "title_en": "BGM_EVE_ZETSUBOU_RETURN",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_EVE_ZETSUBOU_RETURN",
+      "candidate_title": "失望の風",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "失望の風",
+      "en": "Winds of Despair"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_EVE_ZETSUBOU_RETURN",
+          "en": "Winds of Despair",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_EVE_ZETSUBOU_RETURN",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 125,
+    "internal_name": "BGM_MAP_PERIPPAATOU",
+    "internal_filename": "BGM_MAP_PERIPPAATOU.dspadpcm.bcstm",
+    "title_ja": "ペリッパー島",
+    "title_en": "Pelipper Island",
+    "jukebox_number": 125,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #125; English list order #125",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 58,
+    "internal_name": "BGM_MAP_TAIRIKU_KAZE",
+    "internal_filename": "BGM_MAP_TAIRIKU_KAZE.dspadpcm.bcstm",
+    "title_ja": "風の大陸 パラムタウン",
+    "title_en": "Air Continent: Baram Town",
+    "jukebox_number": 58,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #058; English list order #058",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 118,
+    "internal_name": "BGM_MAP_TAIRIKU_KIRI",
+    "internal_filename": "BGM_MAP_TAIRIKU_KIRI.dspadpcm.bcstm",
+    "title_ja": "霧の大陸 ノエタウン",
+    "title_en": "Mist Continent: Noe Town",
+    "jukebox_number": 118,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #118; English list order #118",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 117,
+    "internal_name": "BGM_MAP_TAIRIKU_KUSA",
+    "internal_filename": "BGM_MAP_TAIRIKU_KUSA.dspadpcm.bcstm",
+    "title_ja": "草の大陸 カピンタウン",
+    "title_en": "Grass Continent: Capim Town",
+    "jukebox_number": 117,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #117; English list order #117",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 119,
+    "internal_name": "BGM_MAP_TAIRIKU_SUNA",
+    "internal_filename": "BGM_MAP_TAIRIKU_SUNA.dspadpcm.bcstm",
+    "title_ja": "砂の大陸 ラムルタウン",
+    "title_en": "Sand Continent: Sahra Town",
+    "jukebox_number": 119,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #119; English list order #119",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 1,
+    "internal_name": "BGM_SYS_MAIN_THEME",
+    "internal_filename": "BGM_SYS_MAIN_THEME.dspadpcm.bcstm",
+    "title_ja": "ポケモン超不思議のダンジョン メインテーマ",
+    "title_en": "Main Theme",
+    "jukebox_number": 1,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #001; English list order #001",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 175,
+    "internal_name": "BGM_SYS_MENU",
+    "internal_filename": "BGM_SYS_MENU.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_SYS_MENU",
+    "title_en": "BGM_SYS_MENU",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_SYS_MENU",
+      "candidate_title": "トップメニュー",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "トップメニュー",
+      "en": ""
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_SYS_MENU",
+          "en": "Main Menu",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "sky:2",
+          "en": "Top Menu Theme",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "time:2",
+          "en": "Top Menu Theme",
+          "basis": "Japanese title match only; audio identity unverified"
+        },
+        {
+          "game": "EOS",
+          "id": "dark:2",
+          "en": "Top Menu Theme",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_SYS_MENU",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 135,
+    "internal_name": "BGM_SYS_MINIGAME_01",
+    "internal_filename": "BGM_SYS_MINIGAME_01.dspadpcm.bcstm",
+    "title_ja": "Vルーレット！",
+    "title_en": "V-Wheeeeeel!!!",
+    "jukebox_number": 135,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #135; English list order #135",
+    "loop_status": "unknown"
+  },
+  {
+    "internal_id": 174,
+    "internal_name": "BGM_SYS_MINIGAME_02",
+    "internal_filename": "BGM_SYS_MINIGAME_02.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_SYS_MINIGAME_02",
+    "title_en": "BGM_SYS_MINIGAME_02",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_SYS_MINIGAME_02",
+      "candidate_title": "おたからサルベージ",
+      "evidence": "収録あり、使用未確認",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "おたからサルベージ",
+      "en": "Sunken Treasure"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_SYS_MINIGAME_02",
+          "en": "Sunken Treasure",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_SYS_MINIGAME_02",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 193,
+    "internal_name": "BGM_SYS_MINIGAME_03",
+    "internal_filename": "BGM_SYS_MINIGAME_03.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_SYS_MINIGAME_03",
+    "title_en": "BGM_SYS_MINIGAME_03",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_SYS_MINIGAME_03",
+      "candidate_title": "ツンベアーホッケー",
+      "evidence": "静的再生指示あり、実行未確認 / script/menu/menu_shop_v_roulette.lua:2397 PlayBgm",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "ツンベアーホッケー",
+      "en": "Beartic Slide"
+    },
+    "title_provenance": {
+      "english": "gti_waveform_match",
+      "reference_matches": [
+        {
+          "game": "GTI",
+          "id": "BGM_SYS_MINIGAME_03",
+          "en": "Beartic Slide",
+          "basis": "Japanese title match only; audio identity unverified"
+        }
+      ],
+      "note": "候補名は公式名未確定",
+      "waveform_reference": "BGM_SYS_MINIGAME_03",
+      "waveform_min_correlation": 1.0
+    }
+  },
+  {
+    "internal_id": 172,
+    "internal_name": "BGM_SYS_OPENING",
+    "internal_filename": "BGM_SYS_OPENING.dspadpcm.bcstm",
+    "title_ja": "未登録：BGM_SYS_OPENING",
+    "title_en": "BGM_SYS_OPENING",
+    "jukebox_number": null,
+    "status": "research",
+    "verification_status": "unmatched",
+    "evidence": "jukebox.binのBGMシンボル列に一致せず。正式曲名・用途は未確定",
+    "loop_status": "unknown",
+    "research_candidate": true,
+    "research_evidence": {
+      "internal_id": "BGM_SYS_OPENING",
+      "candidate_title": "メインテーマ イントロ",
+      "evidence": "収録あり、使用未確認 / 非公式Wikiは新規セーブ前の開始画面と報告",
+      "source": "https://wikiwiki.jp/pokedun-cho/ジュークボックス"
+    },
+    "display_titles": {
+      "jp": "メインテーマ イントロ",
+      "en": "Main Theme (Intro)"
+    },
+    "title_provenance": {
+      "english": "descriptive_translation",
+      "reference_matches": [],
+      "note": "English descriptive title based on existing Japanese candidate; not an official title.",
+      "waveform_reference": "",
+      "waveform_min_correlation": "",
+      "title_sources": [
+        "Existing local candidate title and PSMD base catalog."
+      ]
+    }
+  },
+  {
+    "internal_id": 2,
+    "internal_name": "BGM_SYS_TOPMENU",
+    "internal_filename": "BGM_SYS_TOPMENU.dspadpcm.bcstm",
+    "title_ja": "トップメニュー",
+    "title_en": "Top Menu",
+    "jukebox_number": 2,
+    "status": "verified",
+    "verification_status": "verified",
+    "evidence": "jukebox.bin UTF-16 symbol/title order #002; English list order #002",
+    "loop_status": "unknown"
+  }
+]

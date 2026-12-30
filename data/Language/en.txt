@@ -1,0 +1,171 @@
+BGM_SYS_MAIN_THEME.dspadpcm.bcstm→Main Theme
+BGM_SYS_TOPMENU.dspadpcm.bcstm→Top Menu
+BGM_EVE_SHINPI.dspadpcm.bcstm→Welcome to the World of Pokémon!
+BGM_EVE_UNIVERSE_02.dspadpcm.bcstm→Things That Live on This Planet
+BGM_EVE_TENSION_01.dspadpcm.bcstm→Why, All of a Sudden?!
+BGM_DUN_01.dspadpcm.bcstm→Open Pass
+BGM_DUN_02.dspadpcm.bcstm→Lush Forest
+BGM_EVE_CALM_01.dspadpcm.bcstm→At Just Such a Moment
+BGM_EVE_ZANNEN_03.dspadpcm.bcstm→It Is What It Is...
+BGM_EVE_SCENERY.dspadpcm.bcstm→Over the Mountains
+BGM_EVE_TITLECATCH.dspadpcm.bcstm→Title Theme
+BGM_EVE_KONOHANANOIE.dspadpcm.bcstm→Nuzleaf's House
+BGM_EVE_CHILDREN_01.dspadpcm.bcstm→Children of Serene Village
+BGM_EVE_ZANNEN_01.dspadpcm.bcstm→Whoa!
+BGM_EVE_ODAYAKA_01.dspadpcm.bcstm→Serene Village
+BGM_EVE_CHILDREN_03.dspadpcm.bcstm→A Little Kerfuffle
+BGM_DUN_03.dspadpcm.bcstm→Foreboding Forest
+BGM_EVE_OKUSOKO_01.dspadpcm.bcstm→Mysteries Within
+BGM_EVE_GAKKOU_01.dspadpcm.bcstm→Let's Go to School!
+BGM_EVE_GAKKOU_02.dspadpcm.bcstm→The Way Home
+BGM_EVE_CHILDREN_02.dspadpcm.bcstm→Pancham and Shelmet
+BGM_EVE_ZANNEN_02.dspadpcm.bcstm→Getting Scolded
+BGM_DUN_04.dspadpcm.bcstm→Drilbur Coal Mine
+BGM_EVE_FEAR_01.dspadpcm.bcstm→The Coming Danger
+BGM_EVE_BOSS_01.dspadpcm.bcstm→Boss Battle: Children's Adventure!
+BGM_EVE_HAPPY.dspadpcm.bcstm→Treasure within Your Heart
+BGM_EVE_THEME_PARTNER_01.dspadpcm.bcstm→Partner's Theme
+BGM_DUN_05.dspadpcm.bcstm→School Forest
+BGM_EVE_CHUKEI.dspadpcm.bcstm→During an Adventure
+BGM_EVE_THEME_PARTNER_02.dspadpcm.bcstm→No Frustration, No Giving Up
+BGM_EVE_GAKKOU_03.dspadpcm.bcstm→Vice Principal Watchog's Theme
+BGM_DUN_06.dspadpcm.bcstm→Glittering Mountain
+BGM_EVE_CALM_02.dspadpcm.bcstm→Mellow
+BGM_EVE_CALM_03.dspadpcm.bcstm→With Big-Hearted Kindness
+BGM_EVE_ZANNEN_04.dspadpcm.bcstm→What to Do...
+BGM_EVE_NAZO_03.dspadpcm.bcstm→Just Where?!
+BGM_DUN_07.dspadpcm.bcstm→Nectar Meadow
+BGM_EVE_CHOUSADAN_02.dspadpcm.bcstm→Wandering Ampharos
+BGM_DUN_08.dspadpcm.bcstm→Poliwrath River
+BGM_EVE_CHOUSADAN_03.dspadpcm.bcstm→Expedition Society Crown
+BGM_EVE_ODAYAKA_02.dspadpcm.bcstm→Quiet Night
+BGM_EVE_NAZO_01.dspadpcm.bcstm→School's Rumors at Night
+BGM_EVE_FUON_01.dspadpcm.bcstm→On Patrol at the School
+BGM_EVE_FUON_02.dspadpcm.bcstm→So Hot...
+BGM_EVE_FUON_03.dspadpcm.bcstm→Terrifying Shadow
+BGM_EVE_NAZO_02.dspadpcm.bcstm→Pale Flame
+BGM_DUN_09.dspadpcm.bcstm→Ancient Barrow
+BGM_EVE_THEME_PARTNER_03.dspadpcm.bcstm→Partner's Theme: Music Box
+BGM_DUN_10.dspadpcm.bcstm→Revelation Mountain
+BGM_EVE_TABIDACHI_01.dspadpcm.bcstm→Children Came to See Us Off...
+BGM_EVE_TABIDACHI_02.dspadpcm.bcstm→Time to Set Out
+BGM_DUN_11.dspadpcm.bcstm→Sheer Mountain Range
+BGM_DUN_12.dspadpcm.bcstm→Gentle Slope Cave
+BGM_EVE_WAIWAITOWN_01.dspadpcm.bcstm→Lively Town
+BGM_EVE_CHOUSADAN_01.dspadpcm.bcstm→Onward, Expedition Society!
+BGM_EVE_CHOUSADAN_04.dspadpcm.bcstm→Expedition Society: Music Box
+BGM_EVE_BOSS_02_ROCK.dspadpcm.bcstm→Legendary Boss Battle: Rock Version!
+BGM_MAP_TAIRIKU_KAZE.dspadpcm.bcstm→Air Continent: Baram Town
+BGM_DUN_13.dspadpcm.bcstm→Echoes of the Mystical Forest
+BGM_EVE_NAZO_04.dspadpcm.bcstm→Mystery of Fossils
+BGM_EVE_FEAR_03.dspadpcm.bcstm→The Coming Danger: Arrangement 1
+BGM_EVE_CHOUSADAN_06.dspadpcm.bcstm→Resilience of the Expedition Society
+BGM_DUN_14.dspadpcm.bcstm→Fire Island Volcano
+BGM_EVE_BOSS_02.dspadpcm.bcstm→Boss Battle: Expedition Society Fight
+BGM_EVE_HENSHIN.dspadpcm.bcstm→The Mystery of the Scarf?! Evolution!
+BGM_EVE_HENSHIN_AFTER.dspadpcm.bcstm→Power of Evolution
+BGM_EVE_BOSS_03.dspadpcm.bcstm→Showdown with a Volcanic Entei!
+BGM_EVE_KONOSEKAIDE.dspadpcm.bcstm→Things Happening in This World
+BGM_EVE_CHOUSADAN_05.dspadpcm.bcstm→Feelings of the Expedition Society
+BGM_DUN_15.dspadpcm.bcstm→Showdown Mountain
+BGM_EVE_OKUSOKO_02.dspadpcm.bcstm→Mysteries Within: Arrangement 1
+BGM_EVE_TENSION_02.dspadpcm.bcstm→Oh No! This Is Bad!
+BGM_EVE_KODAIMOJI.dspadpcm.bcstm→Ancient Letters Left Behind
+BGM_EVE_NANIKAGACHIGAU.dspadpcm.bcstm→Something Is Amiss...
+BGM_EVE_THEME_DARKMATTER_03.dspadpcm.bcstm→Surprise Attack: Yveltal!
+BGM_EVE_THEME_DARKMATTER_01.dspadpcm.bcstm→A Warning to All Pokémon!
+BGM_EVE_KYOMUNOSEKAI.dspadpcm.bcstm→Voidlands
+BGM_DUN_17.dspadpcm.bcstm→Abyssal Badlands
+BGM_EVE_SAD.dspadpcm.bcstm→Within the Sadness
+BGM_DUN_18.dspadpcm.bcstm→Cave of the Deep
+BGM_DUN_19.dspadpcm.bcstm→Calm Craggy Area
+BGM_EVE_THEME_DARKMATTER_02.dspadpcm.bcstm→Void Shadows
+BGM_EVE_SANSEIJUU.dspadpcm.bcstm→A Trio of Sacred Legends
+BGM_DUN_20.dspadpcm.bcstm→Reverse Mountain
+BGM_EVE_OKUSOKO_03.dspadpcm.bcstm→Mysteries Within: Arrangement 2
+BGM_EVE_KIBOUNOTOBIRA_INTRO.dspadpcm.bcstm→Resolve of a Legendary Trio
+BGM_EVE_KIBOUNOTOBIRA.dspadpcm.bcstm→Entrusted Hope
+BGM_DUN_21.dspadpcm.bcstm→Depths of the Submerged Cave
+BGM_DUN_22.dspadpcm.bcstm→Prehistoric Ruins
+BGM_EVE_KOKUHAKU.dspadpcm.bcstm→The Secret of the Lost Memory
+BGM_EVE_THEME_LIFETREE_04.dspadpcm.bcstm→Tree of Life: Island of the South
+BGM_DUN_23.dspadpcm.bcstm→Road to Primeval Forest
+BGM_EVE_THEME_LIFETREE_03.dspadpcm.bcstm→Withered Tree of Life
+BGM_EVE_BOSS_IBERUTARU.dspadpcm.bcstm→Fight with Yveltal and Others!
+BGM_EVE_TODOKU.dspadpcm.bcstm→Make It!
+BGM_EVE_BOKUTACHIHA_TOBERU.dspadpcm.bcstm→We Can Fly!
+BGM_EVE_POKEMON_NO_CHIKARA.dspadpcm.bcstm→Power of Pokémon
+BGM_DUN_24.dspadpcm.bcstm→Tree of Life: Roots
+BGM_DUN_25.dspadpcm.bcstm→Tree of Life: Trunk
+BGM_EVE_POKEMON_NO_CHIKARA_02.dspadpcm.bcstm→We'll Definitely...Take You Down!
+BGM_EVE_BOSS_DARKMATTER_01.dspadpcm.bcstm→First Dark Matter Battle
+BGM_EVE_KYUUCHI.dspadpcm.bcstm→Dark Matter Reborn!
+BGM_EVE_YOWAKUTEMO_AGAKU.dspadpcm.bcstm→Even if You're Weak, Struggle!
+BGM_EVE_OKUSOKO_04.dspadpcm.bcstm→Mysteries Within: Arrangement 3
+BGM_EVE_AKIRAMERUNA.dspadpcm.bcstm→Don't Give Up
+BGM_EVE_BOSS_DARKMATTER_02.dspadpcm.bcstm→Second Dark Matter Battle
+BGM_EVE_UNIVERSE_04.dspadpcm.bcstm→A Bad Feeling That Won't Go Away
+BGM_EVE_ENDING_01.dspadpcm.bcstm→Wh-where Am I...?
+BGM_EVE_ENDING_02.dspadpcm.bcstm→Tree of Life Revived!
+BGM_EVE_ENDING_03.dspadpcm.bcstm→Rejoice, the World Is Saved!
+BGM_EVE_ENDING_04.dspadpcm.bcstm→Heading Home to Serene Village
+BGM_EVE_ENDING_05_MIX.dspadpcm.bcstm→Welcome Home and Thanks!
+BGM_EVE_ENDING_07.dspadpcm.bcstm→Enveloped in Light...
+BGM_EVE_ENDING_08.dspadpcm.bcstm→Time to Part Ways
+BGM_EVE_STAFFCREDIT.dspadpcm.bcstm→The End
+BGM_EVE_EPILOGUE.dspadpcm.bcstm→Epilogue
+BGM_MAP_TAIRIKU_KUSA.dspadpcm.bcstm→Grass Continent: Capim Town
+BGM_MAP_TAIRIKU_KIRI.dspadpcm.bcstm→Mist Continent: Noe Town
+BGM_MAP_TAIRIKU_SUNA.dspadpcm.bcstm→Sand Continent: Sahra Town
+BGM_DUN_30.dspadpcm.bcstm→Whispers of the Forests and Mountains
+BGM_DUN_29.dspadpcm.bcstm→Beach Cave
+BGM_DUN_31.dspadpcm.bcstm→Amp Plains
+BGM_DUN_32.dspadpcm.bcstm→Crystal Cave
+BGM_EVE_BOSS_DENSETSU.dspadpcm.bcstm→Boss Battle with Great Powers!
+BGM_MAP_PERIPPAATOU.dspadpcm.bcstm→Pelipper Island
+BGM_DUN_MONSTERHOUSE.dspadpcm.bcstm→It's a Monster House!
+BGM_DUN_SHOP.dspadpcm.bcstm→Kecleon Shop
+BGM_DUN_STEAL.dspadpcm.bcstm→Stop, Thief!
+BGM_DUN_27.dspadpcm.bcstm→Sand Dune of Spirits
+BGM_DUN_26.dspadpcm.bcstm→Mystery Jungle
+BGM_DUN_28.dspadpcm.bcstm→Purifying Cave
+BGM_DUN_12_OLD.dspadpcm.bcstm→Unlimited Dungeon 1
+BGM_DUN_30_OLD.dspadpcm.bcstm→Unlimited Dungeon 2
+BGM_DUN_31_OLD.dspadpcm.bcstm→Unlimited Dungeon 3
+BGM_SYS_MINIGAME_01.dspadpcm.bcstm→V-Wheeeeeel!!!
+BGM_EVE_BOSS_04_OLD.dspadpcm.bcstm→Battling Legends
+BGM_DUN_01_OLD.dspadpcm.bcstm→Ragged Mountain
+BGM_DUN_01_2_OLD.dspadpcm.bcstm→Illusory Ragged Mountain
+BGM_DUN_02_OLD.dspadpcm.bcstm→Stony Cave
+BGM_DUN_03_OLD.dspadpcm.bcstm→Hazy Pass
+BGM_DUN_25_OLD.dspadpcm.bcstm→Hazy Pass: Highlands
+BGM_DUN_25_2_OLD.dspadpcm.bcstm→Illusory Hazy Pass
+BGM_DUN_14_OLD.dspadpcm.bcstm→Stompstump Peak
+BGM_DUN_05_OLD.dspadpcm.bcstm→Desolate Canyon
+BGM_DUN_04_OLD.dspadpcm.bcstm→Inflora Forest
+BGM_DUN_15_OLD.dspadpcm.bcstm→Crags of Lament
+BGM_DUN_26_OLD.dspadpcm.bcstm→Within the Crags of Lament
+BGM_DUN_17_OLD.dspadpcm.bcstm→Telluric Path
+BGM_DUN_13_OLD.dspadpcm.bcstm→Great Glacier
+BGM_DUN_16_OLD.dspadpcm.bcstm→Glacial Underpass
+BGM_DUN_06_OLD.dspadpcm.bcstm→Glacier Palace
+BGM_DUN_27_OLD.dspadpcm.bcstm→Glacier Palace: Reaches
+BGM_DUN_18_OLD.dspadpcm.bcstm→Kilionea Road
+BGM_DUN_08_OLD.dspadpcm.bcstm→Forest of Shadows
+BGM_DUN_11_OLD.dspadpcm.bcstm→Daybreak Ridge
+BGM_DUN_28_OLD.dspadpcm.bcstm→Daybreak Ridge: Highlands
+BGM_DUN_09_OLD.dspadpcm.bcstm→Ochre Quarry
+BGM_DUN_19_OLD.dspadpcm.bcstm→Withered Savanna
+BGM_DUN_10_OLD.dspadpcm.bcstm→Holehills
+BGM_DUN_10_2_OLD.dspadpcm.bcstm→Illusory Holehills
+BGM_DUN_20_OLD.dspadpcm.bcstm→Scorching Desert
+BGM_DUN_21_OLD.dspadpcm.bcstm→Tyrian Maze
+BGM_DUN_29_OLD.dspadpcm.bcstm→Tyrian Maze: Inner Chamber
+BGM_DUN_22_OLD.dspadpcm.bcstm→Glacier Palace: Eastern Spire
+BGM_DUN_23_OLD.dspadpcm.bcstm→Glacier Palace: Western Spire
+BGM_DUN_24_OLD.dspadpcm.bcstm→Glacier Palace: Great Spire
+BGM_EVE_BOSS_KYUREMU.dspadpcm.bcstm→Clash with Kyurem!
+BGM_EVE_BOSS_HYOUSHOKU_01.dspadpcm.bcstm→The Bittercold: First Battle
+BGM_EVE_BOSS_HYOUSHOKU_02.dspadpcm.bcstm→The Bittercold: Second Battle
+BGM_DLC_002.dspadpcm.bcstm→Battle with Rayquaza
+BGM_DLC_024.dspadpcm.bcstm→Dialga's Fight to the Finish!

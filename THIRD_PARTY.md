@@ -6,3 +6,7 @@
 * BCSTM デコーダーには vgmstream r2168 の実装を参照しています。通知は licenses/vgmstream-COPYING.txt。
 * CPython、Pillow、PyInstaller と同梱ランタイムの個別条件は licenses/audio および別添 Python ソース資料を参照してください。
 * アプリケーションの自作部分は GPL-3.0-or-later です。ゲーム名、曲名、商標と画像の権利は各権利者に帰属します。曲名表にはユーザー提供の曲名、資料に基づく対応名、独自英訳が含まれます。独自英訳は公式名ではありません。ゲーム画像等の権利を許諾するものではありません。ユーザー自作のUIアイコンのみ同梱します。ゲーム画像とカバー画像は同梱しません。
+
+* V1.1 の `tools/pmd_audio_core.dll` は、既存の vgmstream r2168 由来のDSP復号演算を C に移した共通コア（GPL-3.0-or-later）です。対応ソースは 対応する Git タグの `native/pmd_audio_core.c` と `.h`、ビルドスクリプトは `native/build_native.ps1`。ライセンスは `licenses/NATIVE_CORE_LICENSE.txt`、上流の著作権表示は `licenses/vgmstream-COPYING.txt`。WindowsシステムのKERNEL32/UCRTのみをインポートし、追加ランタイムDLLは同梱していません。ツールチェーンと再ビルドについては `NATIVE_CORE_BUILD.md` を参照してください。
+
+* The V1.1 shared native DSP core is GPL-3.0-or-later and preserves the existing vgmstream r2168-derived recurrence. Corresponding C source/header/build script: `native/`; GPL notice and upstream copyright: `licenses/NATIVE_CORE_LICENSE.txt` and `licenses/vgmstream-COPYING.txt`. It imports Windows system KERNEL32/UCRT only. See `NATIVE_CORE_BUILD.md` for compiler and rebuild details.

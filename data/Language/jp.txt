@@ -1,0 +1,171 @@
+BGM_SYS_MAIN_THEME.dspadpcm.bcstm→ポケモン超不思議のダンジョン メインテーマ
+BGM_SYS_TOPMENU.dspadpcm.bcstm→トップメニュー
+BGM_EVE_SHINPI.dspadpcm.bcstm→ようこそ！ ポケモンたちの世界へ！
+BGM_EVE_UNIVERSE_02.dspadpcm.bcstm→この星に生きるもの
+BGM_EVE_TENSION_01.dspadpcm.bcstm→なんでいきなりっ！？
+BGM_DUN_01.dspadpcm.bcstm→ジョバンとうげ
+BGM_DUN_02.dspadpcm.bcstm→シンリョクの森
+BGM_EVE_CALM_01.dspadpcm.bcstm→ちょっとしたひと時に
+BGM_EVE_ZANNEN_03.dspadpcm.bcstm→しかたない……
+BGM_EVE_SCENERY.dspadpcm.bcstm→山を越えて
+BGM_EVE_TITLECATCH.dspadpcm.bcstm→タイトルキャッチ
+BGM_EVE_KONOHANANOIE.dspadpcm.bcstm→コノハナの家
+BGM_EVE_CHILDREN_01.dspadpcm.bcstm→村の子どもたち
+BGM_EVE_ZANNEN_01.dspadpcm.bcstm→わわわわわっ！！
+BGM_EVE_ODAYAKA_01.dspadpcm.bcstm→おだやか村
+BGM_EVE_CHILDREN_03.dspadpcm.bcstm→小さなもめごと
+BGM_DUN_03.dspadpcm.bcstm→こわそうな森
+BGM_EVE_OKUSOKO_01.dspadpcm.bcstm→奥底にひそむもの
+BGM_EVE_GAKKOU_01.dspadpcm.bcstm→学校にいこう！
+BGM_EVE_GAKKOU_02.dspadpcm.bcstm→帰り道
+BGM_EVE_CHILDREN_02.dspadpcm.bcstm→ヤンチャムとチョボマキ
+BGM_EVE_ZANNEN_02.dspadpcm.bcstm→おこられる
+BGM_DUN_04.dspadpcm.bcstm→モグリュー炭鉱
+BGM_EVE_FEAR_01.dspadpcm.bcstm→せまるきょうふ
+BGM_EVE_BOSS_01.dspadpcm.bcstm→ボスバトル！ 子どもたちの冒険！
+BGM_EVE_HAPPY.dspadpcm.bcstm→心の中の宝物
+BGM_EVE_THEME_PARTNER_01.dspadpcm.bcstm→パートナーのテーマ
+BGM_DUN_05.dspadpcm.bcstm→学校うらの森
+BGM_EVE_CHUKEI.dspadpcm.bcstm→冒険のとちゅうで
+BGM_EVE_THEME_PARTNER_02.dspadpcm.bcstm→くじけない あきらめない
+BGM_EVE_GAKKOU_03.dspadpcm.bcstm→ミルホッグ教頭先生のテーマ
+BGM_DUN_06.dspadpcm.bcstm→キララ山
+BGM_EVE_CALM_02.dspadpcm.bcstm→ほのぼの
+BGM_EVE_CALM_03.dspadpcm.bcstm→おおらかな やさしさで
+BGM_EVE_ZANNEN_04.dspadpcm.bcstm→どうしよう……
+BGM_EVE_NAZO_03.dspadpcm.bcstm→いったい どこに……？
+BGM_DUN_07.dspadpcm.bcstm→カンロ草原
+BGM_EVE_CHOUSADAN_02.dspadpcm.bcstm→さすらいのデンリュウ
+BGM_DUN_08.dspadpcm.bcstm→ニョロボンリバー
+BGM_EVE_CHOUSADAN_03.dspadpcm.bcstm→調査団のあかし
+BGM_EVE_ODAYAKA_02.dspadpcm.bcstm→しずかな夜
+BGM_EVE_NAZO_01.dspadpcm.bcstm→夜の学校のウワサ
+BGM_EVE_FUON_01.dspadpcm.bcstm→学校の見回りで
+BGM_EVE_FUON_02.dspadpcm.bcstm→あついよぉ……
+BGM_EVE_FUON_03.dspadpcm.bcstm→おそろしい影
+BGM_EVE_NAZO_02.dspadpcm.bcstm→青白い火
+BGM_DUN_09.dspadpcm.bcstm→いにしえの骨跡
+BGM_EVE_THEME_PARTNER_03.dspadpcm.bcstm→パートナーのテーマ オルゴール
+BGM_DUN_10.dspadpcm.bcstm→テンケイ山
+BGM_EVE_TABIDACHI_01.dspadpcm.bcstm→子どもたちが見送りに……
+BGM_EVE_TABIDACHI_02.dspadpcm.bcstm→旅立ちの時
+BGM_DUN_11.dspadpcm.bcstm→キリタッタ山脈
+BGM_DUN_12.dspadpcm.bcstm→なだらかな洞窟
+BGM_EVE_WAIWAITOWN_01.dspadpcm.bcstm→ワイワイタウン
+BGM_EVE_CHOUSADAN_01.dspadpcm.bcstm→進め！ ポケモン調査団！
+BGM_EVE_CHOUSADAN_04.dspadpcm.bcstm→ポケモン調査団 オルゴール
+BGM_EVE_BOSS_02_ROCK.dspadpcm.bcstm→伝説ボスバトル！ ロックバージョン
+BGM_MAP_TAIRIKU_KAZE.dspadpcm.bcstm→風の大陸 パラムタウン
+BGM_DUN_13.dspadpcm.bcstm→神秘の森
+BGM_EVE_NAZO_04.dspadpcm.bcstm→石化のなぞ
+BGM_EVE_FEAR_03.dspadpcm.bcstm→せまるきょうふ アレンジ１
+BGM_EVE_CHOUSADAN_06.dspadpcm.bcstm→立ち向かうは調査団のほこり
+BGM_DUN_14.dspadpcm.bcstm→炎の島の火山
+BGM_EVE_BOSS_02.dspadpcm.bcstm→ボスバトル！ 調査団の戦い！
+BGM_EVE_HENSHIN.dspadpcm.bcstm→スカーフのナゾ！？ 超進化！
+BGM_EVE_HENSHIN_AFTER.dspadpcm.bcstm→進化のちから
+BGM_EVE_BOSS_03.dspadpcm.bcstm→対決！ カザンのエンテイ！
+BGM_EVE_KONOSEKAIDE.dspadpcm.bcstm→この世界で起きていること
+BGM_EVE_CHOUSADAN_05.dspadpcm.bcstm→調査団の気持ちは同じ！
+BGM_DUN_15.dspadpcm.bcstm→決戦ヶ岳
+BGM_EVE_OKUSOKO_02.dspadpcm.bcstm→奥底にひそむもの アレンジ１
+BGM_EVE_TENSION_02.dspadpcm.bcstm→たいへんだっ！！
+BGM_EVE_KODAIMOJI.dspadpcm.bcstm→残された古代文字
+BGM_EVE_NANIKAGACHIGAU.dspadpcm.bcstm→なにかが…ちがう……！？
+BGM_EVE_THEME_DARKMATTER_03.dspadpcm.bcstm→急襲！ イベルタル！
+BGM_EVE_THEME_DARKMATTER_01.dspadpcm.bcstm→スベテノポケモンニ告グッ！
+BGM_EVE_KYOMUNOSEKAI.dspadpcm.bcstm→虚無の世界
+BGM_DUN_17.dspadpcm.bcstm→ならくの荒野
+BGM_EVE_SAD.dspadpcm.bcstm→悲しみの中で
+BGM_DUN_18.dspadpcm.bcstm→シンエン洞窟
+BGM_DUN_19.dspadpcm.bcstm→静かな岩場
+BGM_EVE_THEME_DARKMATTER_02.dspadpcm.bcstm→虚無の影
+BGM_EVE_SANSEIJUU.dspadpcm.bcstm→伝説の三聖獣
+BGM_DUN_20.dspadpcm.bcstm→地天の山
+BGM_EVE_OKUSOKO_03.dspadpcm.bcstm→奥底にひそむもの アレンジ２
+BGM_EVE_KIBOUNOTOBIRA_INTRO.dspadpcm.bcstm→三聖獣の決意
+BGM_EVE_KIBOUNOTOBIRA.dspadpcm.bcstm→たくされた希望
+BGM_DUN_21.dspadpcm.bcstm→海中洞窟
+BGM_DUN_22.dspadpcm.bcstm→古代遺跡
+BGM_EVE_KOKUHAKU.dspadpcm.bcstm→失われた記憶の秘密
+BGM_EVE_THEME_LIFETREE_04.dspadpcm.bcstm→生命の木 南の島
+BGM_DUN_23.dspadpcm.bcstm→はじまりの森への道
+BGM_EVE_THEME_LIFETREE_03.dspadpcm.bcstm→かれた生命の木
+BGM_EVE_BOSS_IBERUTARU.dspadpcm.bcstm→イベルタルたちとの戦い
+BGM_EVE_TODOKU.dspadpcm.bcstm→とどく！
+BGM_EVE_BOKUTACHIHA_TOBERU.dspadpcm.bcstm→ぼくたちは飛べる！
+BGM_EVE_POKEMON_NO_CHIKARA.dspadpcm.bcstm→ポケモンたちのちから
+BGM_DUN_24.dspadpcm.bcstm→生命の木 はこびの千本根
+BGM_DUN_25.dspadpcm.bcstm→生命の木 かがやきの幹
+BGM_EVE_POKEMON_NO_CHIKARA_02.dspadpcm.bcstm→かならず…たおすから！
+BGM_EVE_BOSS_DARKMATTER_01.dspadpcm.bcstm→ダークマター戦 ファースト
+BGM_EVE_KYUUCHI.dspadpcm.bcstm→再生！ ダークマター！
+BGM_EVE_YOWAKUTEMO_AGAKU.dspadpcm.bcstm→弱くても あがくだけだッ！
+BGM_EVE_OKUSOKO_04.dspadpcm.bcstm→奥底にひそむもの アレンジ３
+BGM_EVE_AKIRAMERUNA.dspadpcm.bcstm→あきらめるな
+BGM_EVE_BOSS_DARKMATTER_02.dspadpcm.bcstm→ダークマター戦 セカンド
+BGM_EVE_UNIVERSE_04.dspadpcm.bcstm→なくならぬ負の感情
+BGM_EVE_ENDING_01.dspadpcm.bcstm→こ…ここは……？
+BGM_EVE_ENDING_02.dspadpcm.bcstm→復活！ 生命の木！
+BGM_EVE_ENDING_03.dspadpcm.bcstm→世界が守られたよろこびで
+BGM_EVE_ENDING_04.dspadpcm.bcstm→おだやか村へ帰ろう
+BGM_EVE_ENDING_05_MIX.dspadpcm.bcstm→おかえり！ そしてありがとう！
+BGM_EVE_ENDING_07.dspadpcm.bcstm→光に包まれて……
+BGM_EVE_ENDING_08.dspadpcm.bcstm→別れの時
+BGM_EVE_STAFFCREDIT.dspadpcm.bcstm→エンディング
+BGM_EVE_EPILOGUE.dspadpcm.bcstm→エピローグ
+BGM_MAP_TAIRIKU_KUSA.dspadpcm.bcstm→草の大陸 カピンタウン
+BGM_MAP_TAIRIKU_KIRI.dspadpcm.bcstm→霧の大陸 ノエタウン
+BGM_MAP_TAIRIKU_SUNA.dspadpcm.bcstm→砂の大陸 ラムルタウン
+BGM_DUN_30.dspadpcm.bcstm→森と山のささやき
+BGM_DUN_29.dspadpcm.bcstm→海岸の洞窟
+BGM_DUN_31.dspadpcm.bcstm→エレキ平原
+BGM_DUN_32.dspadpcm.bcstm→水晶の洞窟
+BGM_EVE_BOSS_DENSETSU.dspadpcm.bcstm→ボスバトル！ 列強伝説！
+BGM_MAP_PERIPPAATOU.dspadpcm.bcstm→ペリッパー島
+BGM_DUN_MONSTERHOUSE.dspadpcm.bcstm→モンスターハウスだ！
+BGM_DUN_SHOP.dspadpcm.bcstm→カクレオンのお店
+BGM_DUN_STEAL.dspadpcm.bcstm→わるものだぁ！
+BGM_DUN_27.dspadpcm.bcstm→せいれいの砂丘
+BGM_DUN_26.dspadpcm.bcstm→ミステリージャングル
+BGM_DUN_28.dspadpcm.bcstm→じょうかの洞窟
+BGM_DUN_12_OLD.dspadpcm.bcstm→無限大ダンジョン１
+BGM_DUN_30_OLD.dspadpcm.bcstm→無限大ダンジョン２
+BGM_DUN_31_OLD.dspadpcm.bcstm→無限大ダンジョン３
+BGM_SYS_MINIGAME_01.dspadpcm.bcstm→Vルーレット！
+BGM_EVE_BOSS_04_OLD.dspadpcm.bcstm→伝説との戦い
+BGM_DUN_01_OLD.dspadpcm.bcstm→でこぼこ山
+BGM_DUN_01_2_OLD.dspadpcm.bcstm→まぼろしのでこぼこ山
+BGM_DUN_02_OLD.dspadpcm.bcstm→石の洞窟
+BGM_DUN_03_OLD.dspadpcm.bcstm→カゲロウ峠
+BGM_DUN_25_OLD.dspadpcm.bcstm→カゲロウ峠 高地
+BGM_DUN_25_2_OLD.dspadpcm.bcstm→まぼろしのカゲロウ峠
+BGM_DUN_14_OLD.dspadpcm.bcstm→トントン山
+BGM_DUN_05_OLD.dspadpcm.bcstm→荒れ果て谷
+BGM_DUN_04_OLD.dspadpcm.bcstm→シキサイの森
+BGM_DUN_15_OLD.dspadpcm.bcstm→ドウコクの谷
+BGM_DUN_26_OLD.dspadpcm.bcstm→ドウコクの谷 奥地
+BGM_DUN_17_OLD.dspadpcm.bcstm→地脈のはざま
+BGM_DUN_13_OLD.dspadpcm.bcstm→大氷河
+BGM_DUN_16_OLD.dspadpcm.bcstm→氷の地下道
+BGM_DUN_06_OLD.dspadpcm.bcstm→グレッシャーパレス
+BGM_DUN_27_OLD.dspadpcm.bcstm→グレッシャーパレス 最上部
+BGM_DUN_18_OLD.dspadpcm.bcstm→ゲノウエア間道
+BGM_DUN_08_OLD.dspadpcm.bcstm→闇夜の森
+BGM_DUN_11_OLD.dspadpcm.bcstm→あかつきの山岳
+BGM_DUN_28_OLD.dspadpcm.bcstm→あかつきの山岳 高地
+BGM_DUN_09_OLD.dspadpcm.bcstm→イエローキャニオン
+BGM_DUN_19_OLD.dspadpcm.bcstm→カレカレ草原
+BGM_DUN_10_OLD.dspadpcm.bcstm→風穴の丘
+BGM_DUN_10_2_OLD.dspadpcm.bcstm→まぼろしの風穴の丘
+BGM_DUN_20_OLD.dspadpcm.bcstm→カエン砂漠
+BGM_DUN_21_OLD.dspadpcm.bcstm→シアンの迷い道
+BGM_DUN_29_OLD.dspadpcm.bcstm→シアンの迷い道 最奥部
+BGM_DUN_22_OLD.dspadpcm.bcstm→グレッシャーパレス 東の塔
+BGM_DUN_23_OLD.dspadpcm.bcstm→グレッシャーパレス 西の塔
+BGM_DUN_24_OLD.dspadpcm.bcstm→グレッシャーパレス 大結晶の塔
+BGM_EVE_BOSS_KYUREMU.dspadpcm.bcstm→キュレム！ 宿命の戦い！
+BGM_EVE_BOSS_HYOUSHOKU_01.dspadpcm.bcstm→氷触体戦 ファースト
+BGM_EVE_BOSS_HYOUSHOKU_02.dspadpcm.bcstm→氷触体戦 セカンド
+BGM_DLC_002.dspadpcm.bcstm→レックウザとの戦い
+BGM_DLC_024.dspadpcm.bcstm→決戦！ ディアルガ！
