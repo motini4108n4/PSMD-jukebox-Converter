@@ -1,4 +1,6 @@
-# PSMD-jukebox Converter V1.2
+# PSMD-jukebox Converter V1.2.1
+
+**V1.2.1:** Adds the original Japanese release year (2015) to WAV, FLAC, MP3 and ALAC metadata. Other tags and audio are unchanged.
 
 A Windows tool to convert locally supplied, legally obtained, already-extracted BCSTM audio. No game, music or cover images are provided.
 
@@ -35,6 +37,6 @@ Tracks with valid loop metadata are not trimmed, even when additional loop repea
 - A missing or invalid native DLL produces a warning in the log and automatically falls back to the original Python decoder.
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2 release](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2.1 release](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2.1)
 
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## V1.2.1
+
+- Adds the original Japanese release year (2015) to WAV, FLAC, MP3 and ALAC without changing audio or other metadata.
+
+
 ## V1.2
 
 - Unified interface layout and song selection with the other converters.

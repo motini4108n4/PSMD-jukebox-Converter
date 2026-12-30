@@ -1,4 +1,6 @@
-# PSMD-jukebox Converter V1.2
+# PSMD-jukebox Converter V1.2.1
+
+**V1.2.1:** 日本での初発売年（2015年）をWAV・FLAC・MP3・ALACの年タグに追加しました。既存タグや音声は変更していません。
 
 非公式の Windows 用変換ツールです。本人が利用できる展開済み BCSTM を入力に指定してください。ゲームや音源は付属しません。
 
@@ -45,4 +47,4 @@ BCSTMの有効なループ情報がない曲には、フェードアウトを適
 - 同梱DLLが欠損・破損している場合は警告をログに表示し、従来のPython復号に自動で切り替わります。
 
 
-[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2 release](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2)
+[Build from source / 対応ソースとビルド手順](BUILD_FROM_REPOSITORY.md) · [v1.2.1 release](https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2.1)

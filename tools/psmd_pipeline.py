@@ -205,7 +205,7 @@ def main():
             if a.tags:
                 tags={"title":str(title),"artist":a.artist or ARTIST,
                       "album":a.album or ALBUM,"albumartist":a.artist or ARTIST,
-                      "genre":a.genre or GENRE,"composer":a.composer}
+                      "genre":a.genre or GENRE,"composer":a.composer,"year":"2015"}
                 if track_no:
                     tags["track"]=f"{track_no}/171"
                 cover_bytes=cover_stage.read_bytes() if cover_stage else None

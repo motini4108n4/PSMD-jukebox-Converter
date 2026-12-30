@@ -54,7 +54,7 @@ def loop_status(internal_name: str) -> str:
 class IntegratedApp:
     def __init__(self, root: tk.Tk) -> None:
         self.root = root
-        self.root.title("PSMD-jukebox Converter V1.2")
+        self.root.title("PSMD-jukebox Converter V1.2.1")
         self.root.geometry("1180x1000")
         self.root.minsize(970, 820)
         self.icon_path = APP_DIR / "artwork" / "jukebox_icon.ico"
@@ -222,7 +222,7 @@ class IntegratedApp:
                 ttk.Label(header,image=self.header_icon).pack(side="left",padx=(0,8))
             except Exception:
                 self.header_icon=None
-        ttk.Label(header, text="PSMD-jukebox Converter V1.2", font=("Segoe UI", 17, "bold")).pack(side="left")
+        ttk.Label(header, text="PSMD-jukebox Converter V1.2.1", font=("Segoe UI", 17, "bold")).pack(side="left")
         selectors=ttk.Frame(outer)
         selectors.grid(row=1,column=0,sticky="ew",**pad)
         ttk.Label(selectors, text=tr("表示言語")).pack(side="left", padx=(0, 5))

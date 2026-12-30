@@ -98,6 +98,9 @@ def tag_file(path, tags, cover_bytes=None, cover_mime="image/png"):
         pic.type = 3
         f.add_picture(pic)
     tags = dict(tags)
+    # Vorbis comments use DATE for the release year. ID3 and MP4 are handled above.
+    if tags.get("year"):
+        tags["date"] = tags.pop("year")
     if tags.get("track"):
         num, _, total = tags.pop("track").partition("/")
         tags["tracknumber"] = num

@@ -1,4 +1,4 @@
-# ビルド手順 (V1.2)
+# ビルド手順 (V1.2.1)
 
 Windows x64、CPython 3.15.0、PyInstaller 6.22.3、Pillow 13.0.0、Mutagen 1.48.1 を使用しました。隔離した仮想環境に requirements-build.txt をインストールしてください。
 

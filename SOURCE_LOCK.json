@@ -1,28 +1,28 @@
 {
-  "release": "v1.2",
-  "release_url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2",
-  "source": "Git commit tagged v1.2",
-  "candidate_source_archive_sha256": "ad601a01a553feaa501b2e393be5dda3316fe87bee563385c16508de1fde2b08",
+  "release": "v1.2.1",
+  "release_url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/tag/v1.2.1",
+  "source": "Git commit tagged v1.2.1",
+  "candidate_source_archive_sha256": "78d69556c73951f460c1c36549ecc8bd4f183cfbbbca11dfcff0d0e5e162f6fe",
   "assets": [
     {
-      "file": "PSMD_V1.2_Windows_x64.zip",
-      "sha256": "4f137a48041e82be5c848f029b26da797a67d6842bb80bd886a7fcd56f7d32e9",
-      "bytes": 34705760,
-      "url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/download/v1.2/PSMD_V1.2_Windows_x64.zip",
+      "file": "PSMD_V1.2.1_Windows_x64.zip",
+      "sha256": "cd92b8cb4adeb444d7dc0f6700464c3d0f001b8ffd1462ec2976ff6dafb3606b",
+      "bytes": 35256733,
+      "url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/download/v1.2.1/PSMD_V1.2.1_Windows_x64.zip",
       "role": "windows_runtime"
     },
     {
-      "file": "PSMD_V1.2_Audio_Corresponding_Source.zip",
+      "file": "PSMD_V1.2.1_Audio_Corresponding_Source.zip",
       "sha256": "76fe0ac87c231cbfb0f5c56d6c3d5530c1b752f8bfb7ab7b2d4a698be8d6daa2",
       "bytes": 44727141,
-      "url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/download/v1.2/PSMD_V1.2_Audio_Corresponding_Source.zip",
+      "url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/download/v1.2.1/PSMD_V1.2.1_Audio_Corresponding_Source.zip",
       "role": "corresponding_source"
     },
     {
-      "file": "PSMD_V1.2_ThirdParty_Python_Source.zip",
+      "file": "PSMD_V1.2.1_ThirdParty_Python_Source.zip",
       "sha256": "81b43495aaf931cc98c883ef48e81323f80fe306d472cfec64123e0fa0388f25",
       "bytes": 140847978,
-      "url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/download/v1.2/PSMD_V1.2_ThirdParty_Python_Source.zip",
+      "url": "https://github.com/motini4108n4/PSMD-jukebox-Converter/releases/download/v1.2.1/PSMD_V1.2.1_ThirdParty_Python_Source.zip",
       "role": "corresponding_source"
     }
   ]

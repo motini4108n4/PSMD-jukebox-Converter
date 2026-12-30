@@ -1,4 +1,4 @@
-# Validation (V1.2; V1.1 decoder measurements retained)
+# Validation (V1.2.1; V1.1 decoder measurements retained)
 
 ## Performance and output checks
 
@@ -21,3 +21,7 @@ All 227 files matched the preceding V1.0 output by SHA-256. The packaged GUI com
 - With the composer setting added, the same four-format GUI tests and nine CLI English/custom/none tests (21 outputs) matched decoded PCM, file names and all other tags. Five UI languages, presets and saved settings passed.
 
 No game data, test audio, keys or cover art is included. The bundled UI icon is retained; see THIRD_PARTY.md and the tagged repository source for licenses.
+
+## Release year metadata regression
+
+Twenty-two representative outputs (four GUI formats, three composer presets and one non-jukebox track) retained PCM, existing tags and names; Mutagen and ffprobe confirmed 2015.
